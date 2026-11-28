@@ -3,13 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Draft only: remove noindex at launch. -->
   <meta name="robots" content="noindex, nofollow">
-  <title>Muzikos kūrybos pamokos Vilniuje | Dominykas Niaura</title>
-  <meta name="description" content="Individualūs muzikos kūrybos susitikimai Vilniuje: gitara, elektronika, kompozicija, gyvas atlikimas.">
+  <link rel="canonical" href="https://dominykasniaura.lt/uzsiemimai/">
+  <title>Alternatyvios muzikos pamokos Vilniuje – gitara ir elektronika | Dominykas Niaura</title>
+  <meta name="description" content="Individualios alternatyvios muzikos pamokos Vilniuje lietuvių ir anglų kalbomis. Netradicinis grojimas gitara, elektroninės muzikos kūryba, sempleriai, efektai ir gyvi pasirodymai.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="lt_LT">
-  <meta property="og:title" content="Muzikos kūrybos pamokos | Dominykas Niaura">
-  <meta property="og:description" content="Muzikos kūryba dviese. Individualios pamokos ir vienkartiniai kūrybiniai susitikimai Vilniuje.">
+  <meta property="og:title" content="Alternatyvios muzikos pamokos | Dominykas Niaura">
+  <meta property="og:description" content="Individualios gitaros, elektroninės muzikos ir kūrybos pamokos bei vienkartinės konsultacijos Vilniuje.">
   <meta property="og:url" content="https://dominykasniaura.lt/uzsiemimai/">
   <meta property="og:image" content="https://dominykasniaura.lt/og-image.png?v=2">
   <meta name="theme-color" content="#090b0a">
@@ -45,6 +47,13 @@
     .info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.5rem 0}.info div{padding:1rem 0;border-top:1px solid var(--line)}.info dt{color:var(--muted);font-size:.85rem}.info dd{margin:.25rem 0 0;font-size:1.25rem;font-weight:600}
     footer{border-bottom:0;color:var(--muted);font-size:.86rem;padding-bottom:2rem}
     @media(max-width:700px){.wrap{width:calc(100% - 2rem)}.hero{padding:3.5rem 0 3rem}section{padding:2.5rem 0}.paths,.videos,.steps{grid-template-columns:1fr}.path{padding:1.25rem}.info{grid-template-columns:1fr;gap:0}.info div{display:flex;justify-content:space-between;align-items:center}.info dd{margin:0}header,footer{flex-wrap:wrap}}
+    .header-actions,.languages{display:flex;align-items:center;gap:1rem}.languages{gap:.45rem;font-size:.84rem}.lang{display:inline-flex;align-items:center;gap:.35rem;padding:.28rem .5rem;border:1px solid transparent;border-radius:.4rem}.lang[aria-current]{border-color:var(--line);color:var(--text)}.lang[aria-disabled=true]{color:var(--muted);opacity:.55;cursor:default}
+    .hero h1{font-size:clamp(2rem,4.6vw,3.7rem);max-width:25ch;line-height:1.16}.hero h1 span{display:block;margin-bottom:.48em}.hero h1 span:last-child{margin-bottom:0}
+    .genres{display:flex;flex-wrap:wrap;gap:.45rem;margin:1.35rem 0 0;padding:0;list-style:none}.genres li{padding:.26rem .7rem;border:1px solid var(--line);border-radius:999px;font-size:.85rem}
+    .gear-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.5rem 0}.gear-group{padding:1.1rem 1.25rem;border:1px solid var(--line);border-radius:1rem;background:var(--panel)}.gear-group h3{font-size:1.05rem}.gear-group ul{font-size:.93rem;margin-bottom:0}
+    button.button{font:inherit;font-weight:600;cursor:pointer}button.button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.email-address{overflow-wrap:anywhere}.copy-status{min-height:1.5em;margin-top:.5rem;font-size:.85rem;color:var(--accent)}
+    .videos.vertical{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.vertical .short{aspect-ratio:9/16}.videos.vertical figure{min-width:0;width:min(100%,380px);margin-inline:auto}.instagram-slot{min-width:0;overflow:hidden;border-radius:.8rem;background:var(--panel)}.instagram-slot .instagram-media{max-width:100%!important;min-width:0!important;width:100%!important;margin:0!important}.instagram-slot iframe{max-width:100%;aspect-ratio:auto;border:0;border-radius:.8rem}.instagram-fallback{display:block;padding:1rem}
+    @media(max-width:540px){.header-actions{gap:.65rem}.gear-grid,.videos.vertical{grid-template-columns:1fr}.hero h1{font-size:clamp(1.9rem,7vw,2.7rem)}}
     @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
   </style>
 </head>
@@ -52,17 +61,17 @@
   <div class="wrap">
     <header>
       <a class="brand" href="/">dominykas niaura</a>
-      <a class="small" href="#kontaktai">Susisiekime</a>
+      <div class="header-actions"><a class="small" href="#kontaktai">Susisiekime</a><nav class="languages" aria-label="Puslapio kalba"><span class="lang" aria-current="page"><span aria-hidden="true">🇱🇹</span> LT</span><span class="lang" lang="en" aria-disabled="true" title="English version coming later"><span aria-hidden="true">🇬🇧</span> EN</span></nav></div>
     </header>
     <main>
       <section class="hero">
         <!-- Working headline and offer name: subject to editorial review. -->
-        <p class="eyebrow">Individualios muzikos kūrybos pamokos</p>
-        <h1>Nuo garso iki muzikos.</h1>
-        <p class="intro">Kilo mintis atverti savo muzikinę virtuvę norintiems kurti. Gal dar tik dairaisi pirmojo instrumento, o gal jau apsistatei instrumentais, bet nežinai, ką su jais visais veikti. Gal galvoje gyvena muzika, kurios niekaip nepavyksta iš ten iškrapštyti.</p>
-        <p class="intro">Susitiktume dviese, klausytumės, grotume, bandytume ir aiškintumėmės, kaip išgauti tai, ką norisi girdėti.</p>
+        <p class="eyebrow">Individualios alternatyvios muzikos pamokos</p>
+        <h1><span>Nori išmokti gitara groti netradiciškai?</span><span>Reikia, kad kas nors užvestų ant kelio kuriant elektroninę muziką?</span><span>Gal jau kuri, bet nežinai, kur su savo muzika judėti toliau?</span></h1>
+        <p class="intro">Kilo mintis rengti individualius muzikinius užsiėmimus. Susitiktume dviese, grotume, klausytumės, bandytume. Mokymosi planą sudarytume būtent tau, pagal tavo muzikinį skonį, patirtį ir tai, ką nori išmokti ar sukurti.</p>
+        <p class="intro">Nebūtina mokėti groti ar turėti instrumentą. O jeigu jau kuri muziką, galime imtis ir konkretaus kūrinio, albumo ar gyvo pasirodymo.</p>
         <div class="actions"><a class="button" href="#keliai">Kaip tai vyktų?</a><a href="#muzika">Paklausyti mano muzikos</a></div>
-        <div class="facts"><span>Vilniuje, gyvai</span><span>90 min.</span><span>Individualiai</span></div>
+        <div class="facts"><span>Vilniuje, gyvai</span><span>90 min.</span><span>Individualiai</span><span>Lietuvių arba anglų kalba / <span lang="en">Lithuanian or English</span></span></div>
       </section>
 
       <section id="keliai">
@@ -72,14 +81,14 @@
           <article class="path primary">
             <p class="eyebrow">01 · Pagrindinis formatas</p>
             <h3>Individualus mokymosi kursas</h3>
-            <p>Susidėliosime tavo mokymosi kryptį pagal tai, ką jau moki, ką klausai ir ką norėtum mokėti. Galėtume pradėti nuo gitaros ir kelių efektų, nuo semplerio, nuo pirmosios kompozicijos arba nuo jau kuriamos muzikos. Susitikimų metu bandysime, tarp jų galėsi pratęsti pradėtus darbus, o kitą kartą pažiūrėsime, kas iš to išėjo. Tempą ir susitikimų dažnį sutarsime kartu.</p>
-            <a class="button" href="mailto:dominykas.niaura@gmail.com?subject=Muzikos%20k%C5%ABrybos%20pamokos">Domina pamokos</a>
+            <p>Vienodos programos visiems nebus. Po pirmojo susitikimo susidėliosime tau individualų mokymosi planą, atsižvelgdami į tavo muzikinį skonį, patirtį, turimus instrumentus ir tikslus. Mokantis jį galėsime koreguoti. Galėtume pradėti nuo gitaros ir kelių efektų, nuo semplerio, nuo pirmosios kompozicijos arba nuo jau kuriamos muzikos. Susitikimų metu bandysime, tarp jų galėsi pratęsti pradėtus darbus, o kitą kartą pažiūrėsime, kas iš to išėjo. Tempą ir susitikimų dažnį sutarsime kartu.</p>
+            <a class="button" href="#kontaktai">Domina pamokos</a>
           </article>
           <article class="path">
             <p class="eyebrow">02 · Alternatyva</p>
             <h3>Vienkartinė konsultacija</h3>
-            <p>Atsinešk rūpimą klausimą, nebaigtą kūrinį, būsimo albumo apmatus ar krūvą laidų, kurių nežinai, kur kišti. Skirsime susitikimą konkrečiam reikalui: išklausysime, išbandysime ir ieškosime sprendimo. Į kursą užsirašyti nebūtina.</p>
-            <a class="button secondary" href="mailto:dominykas.niaura@gmail.com?subject=Vienkartin%C4%97%20muzikos%20konsultacija">Domina konsultacija</a>
+            <p>Atsinešk rūpimą klausimą, nebaigtą kūrinį, būsimo albumo idėją ar krūvą laidų, kurių nežinai, kur kišti. Skirsime susitikimą konkrečiam reikalui: išklausysime, išbandysime ir ieškosime sprendimo. Į kursą užsirašyti nebūtina.</p>
+            <a class="button secondary" href="#kontaktai">Domina konsultacija</a>
           </article>
         </div>
       </section>
@@ -142,6 +151,18 @@
         </div>
       </section>
 
+      <section id="zanrai">
+        <h2>Kokios muzikos?</h2>
+        <p class="intro">Štai muzikos teritorijos, kuriose dažniausiai pats sukuosi ir kurias mielai patyrinėčiau kartu su tavimi. Jei tavo mėgstama muzika gyvena kažkur tarp jų, juo įdomiau.</p>
+        <ul class="genres"><li>ambient</li><li>dream pop</li><li>shoegaze</li><li>post-rock</li><li>slowcore</li><li>drone</li><li>noise</li><li>field recordings</li><li>elektroakustinė muzika</li><li>muzika kinui ir vaizdui</li><li>trip-hop</li><li>dub</li><li>dub techno</li><li>deep house</li><li>leftfield house</li><li>downtempo</li><li>lo-fi</li><li>eksperimentinis repas</li><li>cloud rap</li><li>post-punk</li><li>eksperimentinė elektronika</li></ul>
+      </section>
+
+      <section id="aparatura">
+        <h2>Su kuo galėtume pagroti?</h2>
+        <p class="intro">Jei smalsu, kaip veikia vienas ar kitas aparatas, nebūtina jo iškart pirkti. Štai dalis mano naudojamos aparatūros, kurią galėtume išbandyti per užsiėmimus. Gali atsinešti ir savąją.</p>
+        <div class="gear-grid"><article class="gear-group"><h3>Gitara ir efektai</h3><ul><li>Gretsch G5622T</li><li>Fender Tone Master Twin Reverb</li><li>Boss BD-2 Blues Driver</li><li>Boss TR-2 Tremolo</li><li>Boss DD-8 Digital Delay</li><li>Line 6 DL4 MkII</li><li>EBow</li></ul></article><article class="gear-group"><h3>Sempleriai, sintezatoriai ir valdikliai</h3><ul><li>Roland SP-404MKII</li><li>Akai MPC Live II</li><li>Teenage Engineering OP–XY</li><li>Korg Minilogue XD</li><li>Teenage Engineering PO-33 K.O!</li><li>Novation Launchkey 49 MK4</li><li>Roland VT-4</li></ul></article><article class="gear-group"><h3>Įrašymas ir garso apdorojimas</h3><ul><li>Tascam DR-100MKIII</li><li>Kasetinis Portastudio</li><li>Kontaktiniai mikrofonai</li><li>Electro-Voice RE20</li><li>Universal Audio Apollo Twin</li><li>Universal Audio 610-B (įskiepis)</li><li>Allen & Heath ZED-10FX</li></ul></article></div>
+      </section>
+
       <section id="pirmas">
         <h2>Pirmas susitikimas</h2>
         <p class="intro">Pradžioje man rūpės sužinoti, kokia muzika tau rūpi. O tau, matyt, rūpės sužinoti, ar aš galiu ko nors naudingo išmokyti. Abi užduotis mėginsime išspręsti per pusantros valandos.</p>
@@ -160,24 +181,16 @@
         <p class="intro">Esu Dominykas Niaura. Kuriu ir leidžiu muziką, groju gyvai, kuriu garso takelius bei dirbu prie kitų atlikėjų muzikos. Mano muzikoje dažnai susitinka gitara, ambientas, elektronika, dub ir aplinkos įrašai. Kuriu tiek kompiuteriu, tiek be jo. Esu vienas iš nepriklausomo radijo estakada99 įkūrėjų.</p>
         <p class="intro">Kad nereikėtų visko įsivaizduoti iš teksto, štai keli pavyzdžiai.</p>
         <div class="videos">
-          <figure>
-            <iframe src="https://www.youtube-nocookie.com/embed/9Am6dHZRHUk" title="civilization shmivilization – gitaros improvizacija" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>
-            <figcaption><strong>civilization shmivilization</strong> Gitaros ir efektų improvizacija. <a href="https://youtu.be/9Am6dHZRHUk">YouTube</a></figcaption>
-          </figure>
-          <figure>
-            <iframe src="https://www.youtube-nocookie.com/embed/Oo6qtNCFh98" title="Pož(i)eminiai skaitymai XIII – gyvas atlikimas" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>
-            <figcaption><strong>Pož(i)eminiai skaitymai XIII</strong> Gyvai atliekamas garso takelis poezijai. <a href="https://youtu.be/Oo6qtNCFh98">YouTube</a></figcaption>
-          </figure>
-          <figure>
-            <iframe src="https://www.youtube-nocookie.com/embed/TF5uNNUMxRY" title="Tolsta – dominykas niaura Rework" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>
-            <figcaption><strong>Tolsta (Rework)</strong> Elektroninė Sraigės Efektas kūrinio interpretacija. <a href="https://youtu.be/TF5uNNUMxRY">YouTube</a></figcaption>
-          </figure>
-          <figure>
-            <iframe src="https://www.youtube-nocookie.com/embed/hRzDgdEHSkI" title="bevietystė – albumas" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>
-            <figcaption><strong>bevietystė</strong> Koncepcinis albumas iš elektronikos ir aplinkos įrašų. <a href="https://youtu.be/hRzDgdEHSkI">YouTube</a></figcaption>
-          </figure>
+          <figure><iframe src="https://www.youtube-nocookie.com/embed/Oo6qtNCFh98" title="Pož(i)eminiai skaitymai XIII" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe><figcaption><strong>Pož(i)eminiai skaitymai XIII</strong> Gyvai atliekamas garso takelis poezijai. <a href="https://youtu.be/Oo6qtNCFh98" target="_blank" rel="noopener noreferrer">YouTube</a></figcaption></figure>
+          <figure><iframe src="https://www.youtube-nocookie.com/embed/ceW6QXY_Qdw" title="OP–XY + SP-404MKII" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe><figcaption><strong>OP–XY + SP-404MKII</strong> Naivi melodija pamažu virsta dronu. <a href="https://youtu.be/ceW6QXY_Qdw" target="_blank" rel="noopener noreferrer">YouTube</a></figcaption></figure>
         </div>
-        <p class="small" style="margin-top:1rem">Daugiau: <a href="/">mano kūrybos portfolio</a> · <a href="https://dominykasniaura.bandcamp.com/">Bandcamp</a></p>
+        <div class="videos vertical">
+          <figure><iframe class="short" src="https://www.youtube-nocookie.com/embed/B465WBVGGg0" title="Gitaros live looping" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe><figcaption><strong>Gitaros live looping</strong> Gitaros sluoksniavimas gyvai. <a href="https://youtu.be/B465WBVGGg0" target="_blank" rel="noopener noreferrer">YouTube</a></figcaption></figure>
+          <figure><iframe class="short" src="https://www.youtube-nocookie.com/embed/d-TLgIFx1Ko" title="Dainavimas į stiklainį" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe><figcaption><strong>Dainavimas į stiklainį</strong> Balso įrašymas kontaktiniu mikrofonu. <a href="https://youtu.be/d-TLgIFx1Ko" target="_blank" rel="noopener noreferrer">YouTube</a></figcaption></figure>
+          <figure><div class="instagram-slot"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DdgCfmduC_r/" data-instgrm-version="14" style="background:#fff;border:0;border-radius:3px;margin:0;width:100%;min-width:0;max-width:540px"><a class="instagram-fallback" href="https://www.instagram.com/reel/DdgCfmduC_r/" target="_blank" rel="noopener noreferrer" style="color:#161616">Žiūrėti Instagram: Vaikystės kasetės</a></blockquote></div><figcaption><strong>Vaikystės kasetės</strong> Senų kasetinių įrašų perdirbimas į noise. <a href="https://www.instagram.com/reel/DdgCfmduC_r/" target="_blank" rel="noopener noreferrer">Instagram</a></figcaption></figure>
+          <figure><div class="instagram-slot"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DXgksfVDdFP/" data-instgrm-version="14" style="background:#fff;border:0;border-radius:3px;margin:0;width:100%;min-width:0;max-width:540px"><a class="instagram-fallback" href="https://www.instagram.com/reel/DXgksfVDdFP/" target="_blank" rel="noopener noreferrer" style="color:#161616">Žiūrėti Instagram: Kontaktinis mikrofonas + MPC Live II</a></blockquote></div><figcaption><strong>Kontaktinis mikrofonas + MPC Live II</strong> Improvizacija sempluojant garsus kontaktiniu mikrofonu. <a href="https://www.instagram.com/reel/DXgksfVDdFP/" target="_blank" rel="noopener noreferrer">Instagram</a></figcaption></figure>
+        </div>
+        <p class="intro" style="margin-top:1.5rem">Daugiau tokių bandymų rasi mano <a href="https://www.instagram.com/dom.neura/" target="_blank" rel="noopener noreferrer">Instagram</a> ir <a href="https://www.youtube.com/@niaurus" target="_blank" rel="noopener noreferrer">YouTube</a>, o daugiau mano išleistos muzikos – <a href="/dominykas-niaura">pagrindiniame kūrybos puslapyje</a>.</p>
       </section>
 
       <section id="kontaktai">
@@ -186,10 +199,32 @@
         <!-- Proposed rate; confirm before launch. -->
         <dl class="info"><div><dt>Trukmė</dt><dd>90 min.</dd></div><div><dt>Vieno susitikimo kaina</dt><dd>40 €</dd></div><div><dt>Vieta</dt><dd>Vilnius</dd></div></dl>
         <p class="intro">Parašyk kelis žodžius apie save ir tai, kas domina. Nebūtina turėti gerai suformuluoto tikslo. Galime jį suformuluoti kartu. Dėl laiko ir vietos susitarsime asmeniškai.</p>
-        <div class="actions"><a class="button" href="mailto:dominykas.niaura@gmail.com?subject=Muzikos%20k%C5%ABrybos%20susitikimas">Parašyti man</a><a href="https://www.instagram.com/dom.neura/">Instagram</a></div>
+        <div class="actions"><a class="button" href="https://www.instagram.com/dom.neura/" target="_blank" rel="noopener noreferrer">Parašyti per Instagram</a><button class="button secondary" type="button" id="copy-email">Kopijuoti el. pašto adresą</button></div>
+        <p class="small email-address" id="email-address" style="margin-top:.7rem">dominykas.niaura@gmail.com</p>
+        <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
       </section>
     </main>
-    <footer><a href="/">dominykasniaura.lt</a><a href="mailto:dominykas.niaura@gmail.com">dominykas.niaura@gmail.com</a></footer>
+    <footer><a href="/">dominykasniaura.lt</a><span class="email-address">dominykas.niaura@gmail.com</span></footer>
   </div>
+  <script async src="https://www.instagram.com/embed.js"></script>
+  <script>
+    document.getElementById('copy-email').addEventListener('click', async function () {
+      const address = document.getElementById('email-address');
+      const status = document.getElementById('copy-status');
+      try {
+        await navigator.clipboard.writeText(address.textContent.trim());
+        status.textContent = 'El. pašto adresas nukopijuotas.';
+      } catch (error) {
+        const range = document.createRange();
+        range.selectNodeContents(address);
+        const selection = window.getSelection();
+        if (selection) {
+          selection.removeAllRanges();
+          selection.addRange(range);
+        }
+        status.textContent = 'El. pašto adresą gali nukopijuoti rankiniu būdu.';
+      }
+    });
+  </script>
 </body>
 </html>
