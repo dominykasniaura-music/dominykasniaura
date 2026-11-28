@@ -55,6 +55,31 @@
     .videos.vertical{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.vertical .short{aspect-ratio:9/16}.videos.vertical figure{min-width:0;width:min(100%,380px);margin-inline:auto}.instagram-slot{min-width:0;overflow:hidden;border-radius:.8rem;background:var(--panel)}.instagram-slot .instagram-media{max-width:100%!important;min-width:0!important;width:100%!important;margin:0!important}.instagram-slot iframe{max-width:100%;aspect-ratio:auto;border:0;border-radius:.8rem}.instagram-fallback{display:block;padding:1rem}
     @media(max-width:540px){.header-actions{gap:.65rem}.gear-grid,.videos.vertical{grid-template-columns:1fr}.hero h1{font-size:clamp(1.9rem,7vw,2.7rem)}}
     @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+      /* Refined type scale and vertical rhythm. */
+    :root{font-size:15px}
+    body{line-height:1.65}
+    .wrap{width:min(1000px,calc(100% - 2.5rem))}
+    header{padding:1rem 0}
+    section{padding:2.65rem 0}
+    .hero{padding:1.6rem 0 2.7rem}
+    .hero h1{font-size:clamp(1.35rem,2.6vw,2rem);max-width:32ch;line-height:1.32;letter-spacing:-.025em;margin-bottom:1rem}
+    .hero h1 span{margin-bottom:.35em}
+    h2{font-size:clamp(1.45rem,2.8vw,2rem);margin-bottom:.8rem;line-height:1.25}
+    h3{font-size:1.13rem}
+    .intro{font-size:1rem;max-width:51rem}
+    .eyebrow{font-size:.73rem;margin-bottom:.85rem;letter-spacing:.12em}
+    .actions,.facts,.paths,.topics,.gear-grid,.videos{margin-top:1.2rem}
+    .path{padding:1.3rem;border-radius:1rem}
+    .path p+p{margin-top:.7rem}
+    .topics details{padding:.8rem 0}
+    summary{font-size:1rem}
+    .gear-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
+    .gear-group{padding:1rem;border-radius:.75rem}
+    .gear-group ul{font-size:.89rem}
+    .gear-group li{padding:.12rem 0;overflow-wrap:anywhere}
+    .hero-photo{display:block;width:100%;height:auto;max-height:410px;object-fit:cover;object-position:center 45%;border-radius:.9rem;margin:0 0 1.65rem}
+    @media(max-width:850px){.gear-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:540px){.wrap{width:calc(100% - 2rem)}section{padding:2rem 0}.hero{padding:1rem 0 2rem}.hero h1{font-size:1.45rem}.gear-grid{grid-template-columns:1fr}.hero-photo{max-height:none;margin-bottom:1.2rem}}
   </style>
 </head>
 <body>
@@ -67,9 +92,8 @@
       <section class="hero">
         <!-- Working headline and offer name: subject to editorial review. -->
         <p class="eyebrow">Individualios alternatyvios muzikos pamokos</p>
-        <h1><span>Nori išmokti gitara groti netradiciškai?</span><span>Reikia, kad kas nors užvestų ant kelio kuriant elektroninę muziką?</span><span>Gal jau kuri, bet nežinai, kur su savo muzika judėti toliau?</span></h1>
-        <p class="intro">Kilo mintis rengti individualius muzikinius užsiėmimus. Susitiktume dviese, grotume, klausytumės, bandytume. Mokymosi planą sudarytume būtent tau, pagal tavo muzikinį skonį, patirtį ir tai, ką nori išmokti ar sukurti.</p>
-        <p class="intro">Nebūtina mokėti groti ar turėti instrumentą. O jeigu jau kuri muziką, galime imtis ir konkretaus kūrinio, albumo ar gyvo pasirodymo.</p>
+        <h1><span>Nori išmokti gitara groti netradiciškai?</span><span>Reikia užvesti ant kelio grojant elektroninės muzikos aparatais?</span><span>Gal jau kuri, bet nežinai, kur su savo muzika judėti toliau?</span></h1>
+        <p class="intro">Susitinkam dviese ir paieškosim įdomių grojimo galimybių. Mokymosi planą sudarytume tau pagal tavo muzikinį skonį, patirtį ir tai, ką nori išmokti ar sukurti.</p>
         <div class="actions"><a class="button" href="#keliai">Kaip tai vyktų?</a><a href="#muzika">Paklausyti mano muzikos</a></div>
         <div class="facts"><span>Vilniuje, gyvai</span><span>90 min.</span><span>Individualiai</span><span>Lietuvių arba anglų kalba / <span lang="en">Lithuanian or English</span></span></div>
       </section>
@@ -81,13 +105,18 @@
           <article class="path primary">
             <p class="eyebrow">01 · Pagrindinis formatas</p>
             <h3>Individualus mokymosi kursas</h3>
-            <p>Vienodos programos visiems nebus. Po pirmojo susitikimo susidėliosime tau individualų mokymosi planą, atsižvelgdami į tavo muzikinį skonį, patirtį, turimus instrumentus ir tikslus. Mokantis jį galėsime koreguoti. Galėtume pradėti nuo gitaros ir kelių efektų, nuo semplerio, nuo pirmosios kompozicijos arba nuo jau kuriamos muzikos. Susitikimų metu bandysime, tarp jų galėsi pratęsti pradėtus darbus, o kitą kartą pažiūrėsime, kas iš to išėjo. Tempą ir susitikimų dažnį sutarsime kartu.</p>
+            <p>Vienodos programos visiems nebus.</p>
+            <p>Po pirmojo susitikimo susidėliosime tau individualų mokymosi planą, atsižvelgdami į tavo muzikinį skonį, patirtį, turimus instrumentus ir tikslus. Mokantis jį galėsime koreguoti.</p>
+            <p>Galėtume pradėti nuo gitaros ir kelių efektų, nuo semplerio, nuo pirmosios kompozicijos arba nuo jau kuriamos muzikos.</p>
+            <p>Susitikimų metu bandysime, tarp jų galėsi pratęsti pradėtus darbus, o kitą kartą pažiūrėsime, kas iš to išėjo.</p>
+            <p>Tempą ir susitikimų dažnį sutarsime kartu.</p>
             <a class="button" href="#kontaktai">Domina pamokos</a>
           </article>
           <article class="path">
             <p class="eyebrow">02 · Alternatyva</p>
             <h3>Vienkartinė konsultacija</h3>
-            <p>Atsinešk rūpimą klausimą, nebaigtą kūrinį, būsimo albumo idėją ar krūvą laidų, kurių nežinai, kur kišti. Skirsime susitikimą konkrečiam reikalui: išklausysime, išbandysime ir ieškosime sprendimo. Į kursą užsirašyti nebūtina.</p>
+            <p>Atsinešk rūpimą klausimą, nebaigtą kūrinį, būsimo albumo idėją ar krūvą laidų, kurių nežinai, kur kišti.</p>
+            <p>Skirsime susitikimą konkrečiam reikalui: išklausysime, išbandysime ir ieškosime sprendimo.</p>
             <a class="button secondary" href="#kontaktai">Domina konsultacija</a>
           </article>
         </div>
@@ -154,23 +183,29 @@
       <section id="zanrai">
         <h2>Kokios muzikos?</h2>
         <p class="intro">Štai muzikos teritorijos, kuriose dažniausiai pats sukuosi ir kurias mielai patyrinėčiau kartu su tavimi. Jei tavo mėgstama muzika gyvena kažkur tarp jų, juo įdomiau.</p>
-        <ul class="genres"><li>ambient</li><li>dream pop</li><li>shoegaze</li><li>post-rock</li><li>slowcore</li><li>drone</li><li>noise</li><li>field recordings</li><li>elektroakustinė muzika</li><li>muzika kinui ir vaizdui</li><li>trip-hop</li><li>dub</li><li>dub techno</li><li>deep house</li><li>leftfield house</li><li>downtempo</li><li>lo-fi</li><li>eksperimentinis repas</li><li>cloud rap</li><li>post-punk</li><li>eksperimentinė elektronika</li></ul>
+        <ul class="genres"><li>ambient</li><li>dream pop</li><li>shoegaze</li><li>post-rock</li><li>slowcore</li><li>drone</li><li>noise</li><li>field recordings</li><li>electroacoustic music</li><li>original soundtracks for cinema</li><li>trip-hop</li><li>dub</li><li>dub techno</li><li>deep house</li><li>leftfield house</li><li>downtempo</li><li>lo-fi</li><li>experimental rap</li><li>cloud rap</li><li>post-punk</li><li>experimental electronic</li></ul>
       </section>
 
       <section id="aparatura">
-        <h2>Su kuo galėtume pagroti?</h2>
-        <p class="intro">Jei smalsu, kaip veikia vienas ar kitas aparatas, nebūtina jo iškart pirkti. Štai dalis mano naudojamos aparatūros, kurią galėtume išbandyti per užsiėmimus. Gali atsinešti ir savąją.</p>
-        <div class="gear-grid"><article class="gear-group"><h3>Gitara ir efektai</h3><ul><li>Gretsch G5622T</li><li>Fender Tone Master Twin Reverb</li><li>Boss BD-2 Blues Driver</li><li>Boss TR-2 Tremolo</li><li>Boss DD-8 Digital Delay</li><li>Line 6 DL4 MkII</li><li>EBow</li></ul></article><article class="gear-group"><h3>Sempleriai, sintezatoriai ir valdikliai</h3><ul><li>Roland SP-404MKII</li><li>Akai MPC Live II</li><li>Teenage Engineering OP–XY</li><li>Korg Minilogue XD</li><li>Teenage Engineering PO-33 K.O!</li><li>Novation Launchkey 49 MK4</li><li>Roland VT-4</li></ul></article><article class="gear-group"><h3>Įrašymas ir garso apdorojimas</h3><ul><li>Tascam DR-100MKIII</li><li>Kasetinis Portastudio</li><li>Kontaktiniai mikrofonai</li><li>Electro-Voice RE20</li><li>Universal Audio Apollo Twin</li><li>Universal Audio 610-B (įskiepis)</li><li>Allen & Heath ZED-10FX</li></ul></article></div>
+        <h2>Ką galėtume naudoti?</h2>
+        <p class="intro">Jei smalsu, kaip veikia vienas ar kitas aparatas, nebūtina jo iškart pirkti. Štai dalis mano naudojamos aparatūros, kurią galėtume išbandyti per užsiėmimus.</p>
+        <div class="gear-grid">
+          <article class="gear-group"><h3>Gitaros ir bosinė gitara</h3><ul><li>Gretsch G5622T</li><li>Fender Telecaster</li><li>Takamine GD11MCE-NS</li><li>Squier Limited Edition Classic Vibe '70s Jazz Bass®</li><li>EBow EBow Plus</li></ul></article>
+          <article class="gear-group"><h3>Sempleriai, sintezatoriai ir valdikliai</h3><ul><li>Roland SP-404MKII</li><li>Roland SP-404A</li><li>Akai MPC Live II</li><li>Teenage Engineering OP-XY</li><li>Korg Minilogue XD</li><li>Teenage Engineering PO-33 K.O!</li><li>Novation Launchkey 49 MK4</li><li>Roland VT-4</li></ul></article>
+          <article class="gear-group"><h3>Efektai ir looperiai</h3><ul><li>Boss BD-2 Blues Driver</li><li>Boss TR-2 Tremolo</li><li>Boss DD-8 Digital Delay</li><li>Boss DD-6 Digital Delay</li><li>Boss RE-2 Space Echo</li><li>Boss SL-2 Slicer</li><li>Boss RC-5 Loop Station</li><li>Boss RC-500 Loop Station</li><li>TC Electronic Spark</li><li>Line 6 DL4 MkII</li><li>Marshall EH-1</li></ul></article>
+          <article class="gear-group"><h3>Mikrofonai</h3><ul><li>Electro-Voice RE20</li><li>Shure SM58</li><li>Shure SM57</li><li>Sennheiser e945</li><li>RØDE Lavalier GO ×2</li><li>Kontaktiniai mikrofonai</li><li>Cloudlifter</li></ul></article>
+          <article class="gear-group"><h3>Įrašymas ir miksavimas</h3><ul><li>Tascam Portastudio 464</li><li>Universal Audio Apollo Twin</li><li>Universal Audio 610-B (įskiepis)</li><li>Allen &amp; Heath ZED-10FX</li><li>Behringer XENYX QX1204USB</li></ul></article>
+          <article class="gear-group"><h3>Stiprinimas ir garso atkūrimas</h3><ul><li>Fender Tone Master Twin Reverb</li><li>S90 kolonėlės</li><li>Kali LP-6 V2 studijiniai monitoriai</li></ul></article>
+        </div>
       </section>
 
       <section id="pirmas">
         <h2>Pirmas susitikimas</h2>
-        <p class="intro">Pradžioje man rūpės sužinoti, kokia muzika tau rūpi. O tau, matyt, rūpės sužinoti, ar aš galiu ko nors naudingo išmokyti. Abi užduotis mėginsime išspręsti per pusantros valandos.</p>
         <ol class="steps">
           <li><span class="stepnum">01</span><strong>Susipažįstame ir pasiklausome.</strong> Kalbamės apie tavo patirtį, muzikinius pomėgius, norus, turimus įrankius. Jei turi ką parodyti, pasiklausome ir tavo kūrybos.</li>
           <li><span class="stepnum">02</span><strong>Rankas ant instrumentų.</strong> Pagrojame, išbandome vieną kitą įrenginį ar techniką. Man tai padės suprasti, nuo ko verta pradėti, tau – pažinti mano darbo būdus.</li>
           <li><span class="stepnum">03</span><strong>Kažką padarome.</strong> Čia pat imamės nedidelės kūrybinės užduoties. Tai gali būti garsas, ritmas, eskizas arba bandymas išjudinti tavo jau pradėtą kūrinį.</li>
-          <li><span class="stepnum">04</span><strong>Susitariame, kur toliau.</strong> Aptariame, kas užkabino, susidėliojame tolesnių susitikimų kryptį ir, jei pravers, užduotį iki kito karto.</li>
+          <li><span class="stepnum">04</span><strong>Susitariame, kur toliau.</strong> Aptariame, kas užkabino, susidėliojame tolesnių susitikimų kryptį ir užduotį iki kito karto.</li>
         </ol>
         <p class="intro" style="margin-top:1.2rem">Vienkartinės konsultacijos atveju didžiąją laiko dalį skirsime tavo atsineštam klausimui.</p>
       </section>
@@ -178,7 +213,7 @@
       <section id="muzika">
         <p class="eyebrow">Apie mane</p>
         <h2>Kaip aš pats muzikuoju?</h2>
-        <p class="intro">Esu Dominykas Niaura. Kuriu ir leidžiu muziką, groju gyvai, kuriu garso takelius bei dirbu prie kitų atlikėjų muzikos. Mano muzikoje dažnai susitinka gitara, ambientas, elektronika, dub ir aplinkos įrašai. Kuriu tiek kompiuteriu, tiek be jo. Esu vienas iš nepriklausomo radijo estakada99 įkūrėjų.</p>
+        <p class="intro">Esu Dominykas Niaura. Kuriu ir leidžiu muziką, groju gyvai, kuriu garso takelius bei dirbu prie kitų atlikėjų muzikos. Mano muzikoje dažnai susitinka gitara, ambientas, elektronika, dub ir aplinkos įrašai. Kuriu tiek kompiuteriu, tiek be jo.</p>
         <p class="intro">Kad nereikėtų visko įsivaizduoti iš teksto, štai keli pavyzdžiai.</p>
         <div class="videos">
           <figure><iframe src="https://www.youtube-nocookie.com/embed/Oo6qtNCFh98" title="Pož(i)eminiai skaitymai XIII" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe><figcaption><strong>Pož(i)eminiai skaitymai XIII</strong> Gyvai atliekamas garso takelis poezijai. <a href="https://youtu.be/Oo6qtNCFh98" target="_blank" rel="noopener noreferrer">YouTube</a></figcaption></figure>
@@ -195,7 +230,7 @@
 
       <section id="kontaktai">
         <h2>Susitikime?</h2>
-        <p class="intro">Susitiktume mano namuose Vilniuje, muzikai įrengtame kambario kampelyje. Aparatūros yra, tad gali ateiti ir tuščiomis rankomis. Jei nori dirbti su savo kūriniais ar instrumentais, atsinešk juos.</p>
+        <p class="intro">Susitinkam Vilniuje.</p>
         <!-- Proposed rate; confirm before launch. -->
         <dl class="info"><div><dt>Trukmė</dt><dd>90 min.</dd></div><div><dt>Vieno susitikimo kaina</dt><dd>40 €</dd></div><div><dt>Vieta</dt><dd>Vilnius</dd></div></dl>
         <p class="intro">Parašyk kelis žodžius apie save ir tai, kas domina. Nebūtina turėti gerai suformuluoto tikslo. Galime jį suformuluoti kartu. Dėl laiko ir vietos susitarsime asmeniškai.</p>
