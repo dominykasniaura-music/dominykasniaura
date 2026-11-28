@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Muzikos kūrybos pamokos Vilniuje | Dominykas Niaura</title>
+  <meta name="description" content="Individualūs muzikos kūrybos susitikimai Vilniuje: gitara, elektronika, kompozicija, gyvas atlikimas.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="lt_LT">
+  <meta property="og:title" content="Muzikos kūrybos pamokos | Dominykas Niaura">
+  <meta property="og:description" content="Muzikos kūryba dviese. Individualios pamokos ir vienkartiniai kūrybiniai susitikimai Vilniuje.">
+  <meta property="og:url" content="https://dominykasniaura.lt/uzsiemimai/">
+  <meta property="og:image" content="https://dominykasniaura.lt/og-image.png?v=2">
+  <meta name="theme-color" content="#090b0a">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--bg:#090b0a;--panel:#0f1110;--text:#ece8de;--muted:#aeb3ad;--accent:#a1b9ae;--line:#2a302c;font-family:Montserrat,system-ui,sans-serif;color:var(--text);background:var(--bg);font-synthesis:none}
+    *{box-sizing:border-box} body{margin:0;min-width:320px;line-height:1.7;background:radial-gradient(ellipse at 0 0,rgba(25,57,51,.36),transparent 38rem),var(--bg)}
+    a{color:inherit;text-underline-offset:.22em} a:hover{color:var(--accent)} a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+    .wrap{width:min(1080px,calc(100% - 2.5rem));margin:auto}
+    header,footer{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.4rem 0;border-bottom:1px solid var(--line)}
+    .brand{font-weight:600;text-decoration:none;letter-spacing:-.03em}.small{font-size:.86rem;color:var(--muted)}
+    section{padding:3.5rem 0;border-bottom:1px solid var(--line);scroll-margin-top:1rem}
+    .hero{padding:5rem 0 4rem}.eyebrow{font-size:.74rem;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 1rem}
+    h1,h2,h3,p{margin:0} h1,h2,h3{line-height:1.16;font-weight:600;letter-spacing:-.035em}
+    h1{font-size:clamp(2.6rem,7vw,5rem);max-width:13ch;margin-bottom:1.4rem}
+    h2{font-size:clamp(1.8rem,4vw,2.7rem);margin-bottom:1.1rem} h3{font-size:1.27rem;margin-bottom:.7rem}
+    p+p{margin-top:1rem}.intro{font-size:clamp(1rem,2vw,1.17rem);max-width:49rem;color:var(--muted)}
+    .actions{display:flex;gap:.8rem 1.2rem;flex-wrap:wrap;align-items:center;margin-top:1.6rem}
+    .button{display:inline-flex;align-items:center;justify-content:center;padding:.75rem 1.15rem;background:var(--accent);color:var(--bg);font-weight:600;border:1px solid var(--accent);border-radius:999px;text-decoration:none}
+    .button:hover{background:var(--text);color:var(--bg)}.button.secondary{color:var(--text);background:transparent;border-color:#54645d}.button.secondary:hover{background:#193933}
+    .facts{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin-top:1.7rem;color:var(--muted);font-size:.9rem}
+    .paths{display:grid;grid-template-columns:1.35fr 1fr;gap:1rem;margin-top:1.7rem}.path{border:1px solid var(--line);background:var(--panel);border-radius:1.3rem;padding:1.6rem}
+    .path.primary{border-color:#526c61;background:linear-gradient(140deg,#16231f,#0f1110)}.path p{color:var(--muted)}.path .button{margin-top:1.2rem}
+    .topics{margin-top:1.5rem;display:grid;gap:0}.topics details{border-top:1px solid var(--line);padding:1rem 0}.topics details:last-child{border-bottom:1px solid var(--line)}
+    summary{cursor:pointer;font-size:1.12rem;font-weight:600;list-style-position:outside;margin-left:1.1rem} summary::marker{color:var(--accent)}
+    ul{margin:.8rem 0 .3rem;padding-left:1.3rem;color:var(--muted)}li{padding:.25rem 0}li::marker{color:var(--accent)}
+    .steps{list-style:none;padding:0;margin:1.5rem 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+    .steps li{border-top:1px solid var(--line);padding:1rem 0}.stepnum{display:block;color:var(--accent);font-size:.77rem;margin-bottom:.4rem}.steps strong{display:block;color:var(--text);font-weight:600;margin-bottom:.35rem}
+    .videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;margin-top:1.7rem}figure{margin:0}iframe{width:100%;border:1px solid var(--line);aspect-ratio:16/9;border-radius:.8rem;display:block;background:var(--panel)}figcaption{padding:.6rem 0;color:var(--muted);font-size:.9rem}figcaption strong{color:var(--text);display:block}
+    .info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.5rem 0}.info div{padding:1rem 0;border-top:1px solid var(--line)}.info dt{color:var(--muted);font-size:.85rem}.info dd{margin:.25rem 0 0;font-size:1.25rem;font-weight:600}
+    footer{border-bottom:0;color:var(--muted);font-size:.86rem;padding-bottom:2rem}
+    @media(max-width:700px){.wrap{width:calc(100% - 2rem)}.hero{padding:3.5rem 0 3rem}section{padding:2.5rem 0}.paths,.videos,.steps{grid-template-columns:1fr}.path{padding:1.25rem}.info{grid-template-columns:1fr;gap:0}.info div{display:flex;justify-content:space-between;align-items:center}.info dd{margin:0}header,footer{flex-wrap:wrap}}
+    @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/">dominykas niaura</a>
+      <a class="small" href="#kontaktai">Susisiekime</a>
+    </header>
+    <main>
+      <section class="hero">
+        <!-- Working headline and offer name: subject to editorial review. -->
+        <p class="eyebrow">Individualios muzikos kūrybos pamokos</p>
+        <h1>Nuo garso iki muzikos.</h1>
+        <p class="intro">Kilo mintis atverti savo muzikinę virtuvę norintiems kurti. Gal dar tik dairaisi pirmojo instrumento, o gal jau apsistatei instrumentais, bet nežinai, ką su jais visais veikti. Gal galvoje gyvena muzika, kurios niekaip nepavyksta iš ten iškrapštyti.</p>
+        <p class="intro">Susitiktume dviese, klausytumės, grotume, bandytume ir aiškintumėmės, kaip išgauti tai, ką norisi girdėti.</p>
+        <div class="actions"><a class="button" href="#keliai">Kaip tai vyktų?</a><a href="#muzika">Paklausyti mano muzikos</a></div>
+        <div class="facts"><span>Vilniuje, gyvai</span><span>90 min.</span><span>Individualiai</span></div>
+      </section>
+
+      <section id="keliai">
+        <h2>Vienam kartui ar ilgesniam?</h2>
+        <p class="intro">Pagrindinė mintis – mokytis nuosekliai. Bet kartais viskas, ko reikia, yra vienas geras pokalbis prie instrumento.</p>
+        <div class="paths">
+          <article class="path primary">
+            <p class="eyebrow">01 · Pagrindinis formatas</p>
+            <h3>Individualus mokymosi kursas</h3>
+            <p>Susidėliosime tavo mokymosi kryptį pagal tai, ką jau moki, ką klausai ir ką norėtum mokėti. Galėtume pradėti nuo gitaros ir kelių efektų, nuo semplerio, nuo pirmosios kompozicijos arba nuo jau kuriamos muzikos. Susitikimų metu bandysime, tarp jų galėsi pratęsti pradėtus darbus, o kitą kartą pažiūrėsime, kas iš to išėjo. Tempą ir susitikimų dažnį sutarsime kartu.</p>
+            <a class="button" href="mailto:dominykas.niaura@gmail.com?subject=Muzikos%20k%C5%ABrybos%20pamokos">Domina pamokos</a>
+          </article>
+          <article class="path">
+            <p class="eyebrow">02 · Alternatyva</p>
+            <h3>Vienkartinė konsultacija</h3>
+            <p>Atsinešk rūpimą klausimą, nebaigtą kūrinį, būsimo albumo apmatus ar krūvą laidų, kurių nežinai, kur kišti. Skirsime susitikimą konkrečiam reikalui: išklausysime, išbandysime ir ieškosime sprendimo. Į kursą užsirašyti nebūtina.</p>
+            <a class="button secondary" href="mailto:dominykas.niaura@gmail.com?subject=Vienkartin%C4%97%20muzikos%20konsultacija">Domina konsultacija</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="temos">
+        <h2>Ką čia galėtume nuveikti?</h2>
+        <p class="intro">Keletas priežasčių susitikti. Sąrašas nėra nei programa, nei tavo žinių patikrinimas. Pradėti galima nuo bet kurios vietos.</p>
+        <div class="topics">
+          <details open>
+            <summary>Pradėti, mokytis, išbandyti</summary>
+            <ul>
+              <li>Pradėti kurti muziką, net jei iki šiol negrojai jokiu instrumentu.</li>
+              <li>Susipažinti su elektroninės muzikos kūryba, ritmais, sintezatoriais ir sempleriais.</li>
+              <li>Gitarą panaudoti kiek kitaip: sluoksniuoti garsus, kurti tekstūras, dirbti su efektais ir looperiais.</li>
+              <li>Į muziką įtraukti aplinkos įrašus, atsitiktinius garsus ar akustinius instrumentus.</li>
+              <li>Išmokti improvizuoti ir išbandyti kūrybą be kompiuterio.</li>
+              <li>Paanalizuoti mėgstamų atlikėjų muziką ir pamėginti išgauti panašius garsus.</li>
+            </ul>
+          </details>
+          <details>
+            <summary>Susigaudyti aparatūroje</summary>
+            <ul>
+              <li>Prieš perkant išbandyti mano turimą instrumentą ar efektą.</li>
+              <li>Išmokti naudotis konkrečiu įrenginiu arba geriau pažinti savąjį.</li>
+              <li>Pasitarti, į kokią aparatūrą verta investuoti siekiant konkretaus skambesio.</li>
+              <li>Susidėlioti pedalboardą, signalų grandinę ar elektroninių instrumentų sistemą.</li>
+              <li>Suprasti, kaip tarpusavyje sujungti bei sinchronizuoti instrumentus ir įrašyti jų garsą.</li>
+            </ul>
+          </details>
+          <details>
+            <summary>Kurti kūrinius ir susikurti skambesį</summary>
+            <ul>
+              <li>Iš kelių taktų ar garsų išauginti kompoziciją.</li>
+              <li>Prikelti pusiau baigtus kūrinius, užstrigusius projekto failuose.</li>
+              <li>Susidėlioti albumo, EP ar kito muzikinio projekto koncepciją.</li>
+              <li>Paieškoti savito skambesio, atpažįstamų kūrybos bruožų.</li>
+              <li>Atrasti naujų būdų generuoti, atrinkti ir aranžuoti muzikinę medžiagą.</li>
+              <li>Ieškoti išėjimo iš kūrybinio sąstingio ar pradėti kurti muziką vaizdui.</li>
+            </ul>
+          </details>
+          <details>
+            <summary>Iš studijos persikelti į sceną</summary>
+            <ul>
+              <li>Susiplanuoti pirmą pasirodymą arba perdėlioti esamą live setą.</li>
+              <li>Studijinius kūrinius pritaikyti gyvam atlikimui.</li>
+              <li>Susidėlioti techninę atlikimo sistemą, kurioje liktų vietos improvizacijai.</li>
+              <li>Paieškoti perėjimų tarp kūrinių, pasirodymo dinamikos ir dramaturgijos.</li>
+              <li>Pagalvoti, kaip į pasirodymą įtraukti vaizdą.</li>
+            </ul>
+          </details>
+          <details>
+            <summary>Pasiskolinti dar vieną porą ausų</summary>
+            <ul>
+              <li>Kartu perklausyti kūrinį, aranžuotę ar miksą ir pasikalbėti apie tai, kas veikia, o kas ne.</li>
+              <li>Gauti atsiliepimų apie albumą, projekto idėją ar meninę kryptį.</li>
+              <li>Pasitarti dėl konkretaus muzikinio ar techninio galvosūkio.</li>
+              <li>Pažaisti muzikinėmis idėjomis, pagroti kartu ir pasižiūrėti, kas nutiks.</li>
+            </ul>
+          </details>
+        </div>
+      </section>
+
+      <section id="pirmas">
+        <h2>Pirmas susitikimas</h2>
+        <p class="intro">Pradžioje man rūpės sužinoti, kokia muzika tau rūpi. O tau, matyt, rūpės sužinoti, ar aš galiu ko nors naudingo išmokyti. Abi užduotis mėginsime išspręsti per pusantros valandos.</p>
+        <ol class="steps">
+          <li><span class="stepnum">01</span><strong>Susipažįstame ir pasiklausome.</strong> Kalbamės apie tavo patirtį, muzikinius pomėgius, norus, turimus įrankius. Jei turi ką parodyti, pasiklausome ir tavo kūrybos.</li>
+          <li><span class="stepnum">02</span><strong>Rankas ant instrumentų.</strong> Pagrojame, išbandome vieną kitą įrenginį ar techniką. Man tai padės suprasti, nuo ko verta pradėti, tau – pažinti mano darbo būdus.</li>
+          <li><span class="stepnum">03</span><strong>Kažką padarome.</strong> Čia pat imamės nedidelės kūrybinės užduoties. Tai gali būti garsas, ritmas, eskizas arba bandymas išjudinti tavo jau pradėtą kūrinį.</li>
+          <li><span class="stepnum">04</span><strong>Susitariame, kur toliau.</strong> Aptariame, kas užkabino, susidėliojame tolesnių susitikimų kryptį ir, jei pravers, užduotį iki kito karto.</li>
+        </ol>
+        <p class="intro" style="margin-top:1.2rem">Vienkartinės konsultacijos atveju didžiąją laiko dalį skirsime tavo atsineštam klausimui.</p>
+      </section>
+
+      <section id="muzika">
+        <p class="eyebrow">Apie mane</p>
+        <h2>Kaip aš pats muzikuoju?</h2>
+        <p class="intro">Esu Dominykas Niaura. Kuriu ir leidžiu muziką, groju gyvai, kuriu garso takelius bei dirbu prie kitų atlikėjų muzikos. Mano muzikoje dažnai susitinka gitara, ambientas, elektronika, dub ir aplinkos įrašai. Kuriu tiek kompiuteriu, tiek be jo. Esu vienas iš nepriklausomo radijo estakada99 įkūrėjų.</p>
+        <p class="intro">Kad nereikėtų visko įsivaizduoti iš teksto, štai keli pavyzdžiai.</p>
+        <div class="videos">
+          <figure>
+            <iframe src="https://www.youtube-nocookie.com/embed/9Am6dHZRHUk" title="civilization shmivilization – gitaros improvizacija" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>
+            <figcaption><strong>civilization shmivilization</strong> Gitaros ir efektų improvizacija. <a href="https://youtu.be/9Am6dHZRHUk">YouTube</a></figcaption>
+          </figure>
+          <figure>
+            <iframe src="https://www.youtube-nocookie.com/embed/Oo6qtNCFh98" title="Pož(i)eminiai skaitymai XIII – gyvas atlikimas" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>
+            <figcaption><strong>Pož(i)eminiai skaitymai XIII</strong> Gyvai atliekamas garso takelis poezijai. <a href="https://youtu.be/Oo6qtNCFh98">YouTube</a></figcaption>
+          </figure>
+          <figure>
+            <iframe src="https://www.youtube-nocookie.com/embed/TF5uNNUMxRY" title="Tolsta – dominykas niaura Rework" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>
+            <figcaption><strong>Tolsta (Rework)</strong> Elektroninė Sraigės Efektas kūrinio interpretacija. <a href="https://youtu.be/TF5uNNUMxRY">YouTube</a></figcaption>
+          </figure>
+          <figure>
+            <iframe src="https://www.youtube-nocookie.com/embed/hRzDgdEHSkI" title="bevietystė – albumas" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>
+            <figcaption><strong>bevietystė</strong> Koncepcinis albumas iš elektronikos ir aplinkos įrašų. <a href="https://youtu.be/hRzDgdEHSkI">YouTube</a></figcaption>
+          </figure>
+        </div>
+        <p class="small" style="margin-top:1rem">Daugiau: <a href="/">mano kūrybos portfolio</a> · <a href="https://dominykasniaura.bandcamp.com/">Bandcamp</a></p>
+      </section>
+
+      <section id="kontaktai">
+        <h2>Susitikime?</h2>
+        <p class="intro">Susitiktume mano namuose Vilniuje, muzikai įrengtame kambario kampelyje. Aparatūros yra, tad gali ateiti ir tuščiomis rankomis. Jei nori dirbti su savo kūriniais ar instrumentais, atsinešk juos.</p>
+        <!-- Proposed rate; confirm before launch. -->
+        <dl class="info"><div><dt>Trukmė</dt><dd>90 min.</dd></div><div><dt>Vieno susitikimo kaina</dt><dd>40 €</dd></div><div><dt>Vieta</dt><dd>Vilnius</dd></div></dl>
+        <p class="intro">Parašyk kelis žodžius apie save ir tai, kas domina. Nebūtina turėti gerai suformuluoto tikslo. Galime jį suformuluoti kartu. Dėl laiko ir vietos susitarsime asmeniškai.</p>
+        <div class="actions"><a class="button" href="mailto:dominykas.niaura@gmail.com?subject=Muzikos%20k%C5%ABrybos%20susitikimas">Parašyti man</a><a href="https://www.instagram.com/dom.neura/">Instagram</a></div>
+      </section>
+    </main>
+    <footer><a href="/">dominykasniaura.lt</a><a href="mailto:dominykas.niaura@gmail.com">dominykas.niaura@gmail.com</a></footer>
+  </div>
+</body>
+</html>
