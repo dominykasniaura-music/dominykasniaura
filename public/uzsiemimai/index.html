@@ -52,7 +52,7 @@
     .genres{display:flex;flex-wrap:wrap;gap:.45rem;margin:1.35rem 0 0;padding:0;list-style:none}.genres li{padding:.26rem .7rem;border:1px solid var(--line);border-radius:999px;font-size:.85rem}
     .gear-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.5rem 0}.gear-group{padding:1.1rem 1.25rem;border:1px solid var(--line);border-radius:1rem;background:var(--panel)}.gear-group h3{font-size:1.05rem}.gear-group ul{font-size:.93rem;margin-bottom:0}
     button.button{font:inherit;font-weight:600;cursor:pointer}button.button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.email-address{overflow-wrap:anywhere}.copy-status{min-height:1.5em;margin-top:.5rem;font-size:.85rem;color:var(--accent)}
-    .videos.vertical{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.vertical .short{aspect-ratio:9/16}.videos.vertical figure{min-width:0;width:min(100%,380px);margin-inline:auto}.instagram-slot{min-width:0;overflow:hidden;border-radius:.8rem;background:var(--panel)}.instagram-slot .instagram-media{max-width:100%!important;min-width:0!important;width:100%!important;margin:0!important}.instagram-slot iframe{max-width:100%;aspect-ratio:auto;border:0;border-radius:.8rem}.instagram-fallback{display:block;padding:1rem}
+    .videos.vertical{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.vertical .short{aspect-ratio:9/16}.videos.vertical figure{min-width:0;width:min(100%,380px);margin-inline:auto}
     @media(max-width:540px){.header-actions{gap:.65rem}.gear-grid,.videos.vertical{grid-template-columns:1fr}.hero h1{font-size:clamp(1.9rem,7vw,2.7rem)}}
     @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
       /* Refined type scale and vertical rhythm. */
@@ -80,6 +80,29 @@
     .hero-photo{display:block;width:100%;height:auto;max-height:410px;object-fit:cover;object-position:center 45%;border-radius:.9rem;margin:0 0 1.65rem}
     @media(max-width:850px){.gear-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:540px){.wrap{width:calc(100% - 2rem)}section{padding:2rem 0}.hero{padding:1rem 0 2rem}.hero h1{font-size:1.45rem}.gear-grid{grid-template-columns:1fr}.hero-photo{max-height:none;margin-bottom:1.2rem}}
+      .hero h1{font-size:clamp(1.15rem,2.1vw,1.65rem);max-width:100%;text-align:center;line-height:1.45;margin:0 auto 1.1rem;letter-spacing:-.02em}
+    .hero h1 span{margin-bottom:.15em}
+    .hero > .eyebrow{text-align:center}
+    .hero > .intro{margin-inline:auto;text-align:center;max-width:47rem}
+    .hero > .actions,.hero > .facts{justify-content:center;text-align:center}
+    .topics summary{display:flex;align-items:center;gap:.8rem;margin-left:0;list-style:none}
+    .topics summary::-webkit-details-marker,.gear-disclosure summary::-webkit-details-marker{display:none}
+    .topic-icon{flex:0 0 20px;color:var(--accent)}
+    .topic-toggle{margin-left:auto;width:14px;height:14px;position:relative;flex:none;color:var(--muted)}
+    .topic-toggle::before,.topic-toggle::after{content:"";position:absolute;background:currentColor;left:1px;right:1px;height:1px;top:6px}
+    .topic-toggle::after{transform:rotate(90deg)}
+    .topics details[open] .topic-toggle::after{display:none}
+    .topics ul{margin-left:1.8rem}
+    .gear-disclosure{margin-top:1rem}
+    .gear-disclosure summary{display:inline-flex;align-items:center;gap:.8rem;margin:0;padding:.65rem 1rem;border:1px solid #54645d;border-radius:999px;color:var(--text);font-size:.9rem;font-weight:500;list-style:none}
+    .gear-disclosure summary:hover{background:#193933}
+    .gear-hide,.gear-disclosure[open] .gear-show{display:none}
+    .gear-disclosure[open] .gear-hide{display:inline}
+    .gear-arrow{width:8px;height:8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+    .gear-disclosure[open] .gear-arrow{transform:translateY(2px) rotate(225deg)}
+    .email-copy{gap:.5rem;max-width:100%}.copy-icon{flex:none}
+    .copy-status:empty{min-height:0;margin:0}
+    @media(max-width:540px){.hero h1{font-size:1.15rem}.topics summary{gap:.55rem}.topics ul{margin-left:.8rem}.email-copy{font-size:.88rem!important}}
   </style>
 </head>
 <body>
@@ -100,8 +123,7 @@
       </section>
 
       <section id="keliai">
-        <h2>Vienam kartui ar ilgesniam?</h2>
-        <p class="intro">Pagrindinė mintis – mokytis nuosekliai. Bet kartais viskas, ko reikia, yra vienas geras pokalbis prie instrumento.</p>
+        <h2>Vienam kartui ar pilną programą?</h2>
         <div class="paths">
           <article class="path primary">
             <p class="eyebrow">01 · Pagrindinis formatas</p>
@@ -124,11 +146,11 @@
       </section>
 
       <section id="temos">
-        <h2>Ką čia galėtume nuveikti?</h2>
+        <h2>Ką galėtume nuveikti?</h2>
         <p class="intro">Keletas priežasčių susitikti. Sąrašas nėra nei programa, nei tavo žinių patikrinimas. Pradėti galima nuo bet kurios vietos.</p>
         <div class="topics">
           <details open>
-            <summary>Pradėti, mokytis, išbandyti</summary>
+            <summary><svg class="topic-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 7v14M3 5c3-1 6 0 9 2 3-2 6-3 9-2v14c-3-1-6 0-9 2-3-2-6-3-9-2z"/></svg><span>Pradėti, mokytis, išbandyti</span><span class="topic-toggle" aria-hidden="true"></span></summary>
             <ul>
               <li>Pradėti kurti muziką, net jei iki šiol negrojai jokiu instrumentu.</li>
               <li>Susipažinti su elektroninės muzikos kūryba, ritmais, sintezatoriais ir sempleriais.</li>
@@ -139,7 +161,7 @@
             </ul>
           </details>
           <details>
-            <summary>Susigaudyti aparatūroje</summary>
+            <summary><svg class="topic-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="8" cy="7" r="2" fill="var(--bg)"/><circle cx="16" cy="12" r="2" fill="var(--bg)"/><circle cx="10" cy="17" r="2" fill="var(--bg)"/></svg><span>Susigaudyti aparatūroje</span><span class="topic-toggle" aria-hidden="true"></span></summary>
             <ul>
               <li>Prieš perkant išbandyti mano turimą instrumentą ar efektą.</li>
               <li>Išmokti naudotis konkrečiu įrenginiu arba geriau pažinti savąjį.</li>
@@ -149,7 +171,7 @@
             </ul>
           </details>
           <details>
-            <summary>Kurti kūrinius ir susikurti skambesį</summary>
+            <summary><svg class="topic-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h3l2-6 4 12 4-12 2 6h3"/></svg><span>Kurti kūrinius ir susikurti skambesį</span><span class="topic-toggle" aria-hidden="true"></span></summary>
             <ul>
               <li>Iš kelių taktų ar garsų išauginti kompoziciją.</li>
               <li>Prikelti pusiau baigtus kūrinius, užstrigusius projekto failuose.</li>
@@ -160,7 +182,7 @@
             </ul>
           </details>
           <details>
-            <summary>Iš studijos persikelti į sceną</summary>
+            <summary><svg class="topic-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4m-4 0h8"/></svg><span>Iš studijos persikelti į sceną</span><span class="topic-toggle" aria-hidden="true"></span></summary>
             <ul>
               <li>Susiplanuoti pirmą pasirodymą arba perdėlioti esamą live setą.</li>
               <li>Studijinius kūrinius pritaikyti gyvam atlikimui.</li>
@@ -170,7 +192,7 @@
             </ul>
           </details>
           <details>
-            <summary>Pasiskolinti dar vieną porą ausų</summary>
+            <summary><svg class="topic-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 10a6 6 0 1 1 12 0c0 4-4 4-4 8a2.5 2.5 0 0 1-5 0M9 10a3 3 0 0 1 6 0c0 2-2 2-2 4"/></svg><span>Pasiskolinti dar vieną porą ausų</span><span class="topic-toggle" aria-hidden="true"></span></summary>
             <ul>
               <li>Kartu perklausyti kūrinį, aranžuotę ar miksą ir pasikalbėti apie tai, kas veikia, o kas ne.</li>
               <li>Gauti atsiliepimų apie albumą, projekto idėją ar meninę kryptį.</li>
@@ -183,30 +205,33 @@
 
       <section id="zanrai">
         <h2>Kokia muzika?</h2>
-        <p class="intro">Štai muzikos teritorijos, kuriose dažniausiai pats sukuosi ir kurias mielai patyrinėčiau kartu su tavimi. Jei tavo mėgstama muzika gyvena kažkur tarp jų, juo įdomiau.</p>
+        <p class="intro">Štai muzikos teritorijos, kuriose dažniausiai pats sukuosi ir kurias mielai patyrinėčiau kartu su tavimi. Jei tavo mėgstama muzika gyvena kažkur tarp jų, juo įdomiau:</p>
         <ul class="genres"><li>ambient</li><li>dream pop</li><li>shoegaze</li><li>post-rock</li><li>slowcore</li><li>drone</li><li>noise</li><li>field recordings</li><li>electroacoustic music</li><li>original soundtracks for cinema</li><li>trip-hop</li><li>dub</li><li>dub techno</li><li>deep house</li><li>leftfield house</li><li>downtempo</li><li>lo-fi</li><li>experimental rap</li><li>cloud rap</li><li>post-punk</li><li>experimental electronic</li></ul>
       </section>
 
       <section id="aparatura">
         <h2>Ką galėtume naudoti?</h2>
-        <p class="intro">Jei smalsu, kaip veikia vienas ar kitas aparatas, nebūtina jo iškart pirkti. Štai keletas mano naudojamų instrumentų ir aparatų, kuriuos galėtume išbandyti per užsiėmimus. Sąrašas nebaigtinis.</p>
-        <div class="gear-grid">
+        <p class="intro">Jei smalsu, kaip veikia vienas ar kitas aparatas, nebūtina jo iškart pirkti. Štai keletas mano naudojamų instrumentų ir aparatų, kuriuos galėtume išbandyti per užsiėmimus. Sąrašas nebaigtinis:</p>
+        <details class="gear-disclosure">
+          <summary><span class="gear-show">Peržiūrėti aparatūros sąrašą</span><span class="gear-hide">Suskleisti aparatūros sąrašą</span><span class="gear-arrow" aria-hidden="true"></span></summary>
+          <div class="gear-grid">
           <article class="gear-group"><h3>Gitaros</h3><ul><li>Gretsch G5622T</li><li>Fender Telecaster</li><li>Takamine GD11MCE-NS</li><li>Squier Limited Edition Classic Vibe '70s Jazz Bass®</li><li>EBow EBow Plus</li></ul></article>
           <article class="gear-group"><h3>Sempleriai, sintezatoriai ir kontroleriai</h3><ul><li>Roland SP-404MKII</li><li>Roland SP-404A</li><li>Akai MPC Live II</li><li>Teenage Engineering OP-XY</li><li>Korg Minilogue XD</li><li>Teenage Engineering PO-33 K.O!</li><li>Novation Launchkey 49 MK4</li><li>Roland VT-4</li></ul></article>
           <article class="gear-group"><h3>Efektai</h3><ul><li>Boss BD-2 Blues Driver</li><li>Boss TR-2 Tremolo</li><li>Boss DD-8 Digital Delay</li><li>Boss DD-6 Digital Delay</li><li>Boss RE-2 Space Echo</li><li>Boss SL-2 Slicer</li><li>Boss RC-5 Loop Station</li><li>Boss RC-500 Loop Station</li><li>TC Electronic Spark</li><li>Line 6 DL4 MkII</li><li>Marshall EH-1</li><li>MXR Micro Amp</li><li>Wampler Mini Ego Compressor</li></ul></article>
           <article class="gear-group"><h3>Mikrofonai</h3><ul><li>Electro-Voice RE20</li><li>Shure SM58</li><li>Shure SM57</li><li>Sennheiser e945</li><li>RØDE Lavalier GO</li><li>Korg CM-300 BK</li></ul></article>
           <article class="gear-group"><h3>Įrašymas ir miksavimas</h3><ul><li>Tascam Portastudio 464</li><li>Universal Audio Apollo Twin</li><li>Allen &amp; Heath ZED-10FX</li><li>Behringer XENYX QX1204USB</li><li>Ableton Live 11/12</li></ul></article>
           <article class="gear-group"><h3>Garsinimas</h3><ul><li>Fender Tone Master Twin Reverb</li><li>Radiotehnika S-90</li><li>Kali LP-6 V2 studijiniai monitoriai</li></ul></article>
-          <article class="gear-group"><h3>Kiti instrumentai</h3><ul><li>Shakers</li><li>Tambourines</li><li>Harmonica</li></ul></article>
-        </div>
+          <article class="gear-group"><h3>Kiti instrumentai</h3><ul><li>Šeikeriai</li><li>Tamburinai</li><li>Lūpinė armonikėlė</li><li>Vėjo varpeliai</li></ul></article>
+          </div>
+        </details>
       </section>
 
       <section id="pirmas">
-        <h2>Koks būtų pirmas susitikimas?</h2>
+        <h2>Kaip atrodo pirmasis susitikimas?</h2>
         <ol class="steps">
-          <li><span class="stepnum">01</span><strong>Susipažįstame ir pasiklausome.</strong> Kalbamės apie tavo patirtį, muzikinius pomėgius, norus, turimus įrankius. Jei turi ką parodyti, pasiklausome ir tavo kūrybos.</li>
+          <li><span class="stepnum">01</span><strong>Susipažįstame ir pasiklausome.</strong> Kalbamės apie tavo patirtį, muzikinius pomėgius, norus, turimus įrankius. Pasiklausome muzikos, kurią mėgsti ir kuri tave įkvepia, o jei turi ką parodyti – ir tavo kūrybos.</li>
           <li><span class="stepnum">02</span><strong>Rankas ant instrumentų.</strong> Pagrojame, išbandome vieną kitą įrenginį ar techniką. Man tai padės suprasti, nuo ko verta pradėti, tau – pažinti mano darbo būdus.</li>
-          <li><span class="stepnum">03</span><strong>Kažką padarome.</strong> Čia pat imamės nedidelės kūrybinės užduoties. Tai gali būti garsas, ritmas, eskizas arba bandymas išjudinti tavo jau pradėtą kūrinį.</li>
+          <li><span class="stepnum">03</span><strong>Kažką padarome.</strong> Čia pat imamės nedidelės kūrybinės užduoties. Tai gali būti naujas eskizas arba bandymas išjudinti tavo jau pradėtą kūrinį.</li>
           <li><span class="stepnum">04</span><strong>Susitariame, kur toliau.</strong> Aptariame, kas užkabino, susidėliojame tolesnių susitikimų kryptį ir užduotį iki kito karto.</li>
         </ol>
         <p class="intro" style="margin-top:1.2rem">Vienkartinės konsultacijos atveju didžiąją laiko dalį skirsime tavo atsineštam klausimui.</p>
@@ -224,26 +249,23 @@
         <div class="videos vertical">
           <figure><iframe class="short" src="https://www.youtube-nocookie.com/embed/B465WBVGGg0" title="Gitaros live looping" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe><figcaption><strong>Gitaros live looping</strong> Gitaros sluoksniavimas gyvai. <a href="https://youtu.be/B465WBVGGg0" target="_blank" rel="noopener noreferrer">YouTube</a></figcaption></figure>
           <figure><iframe class="short" src="https://www.youtube-nocookie.com/embed/d-TLgIFx1Ko" title="Dainavimas į stiklainį" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe><figcaption><strong>Dainavimas į stiklainį</strong> Balso įrašymas kontaktiniu mikrofonu. <a href="https://youtu.be/d-TLgIFx1Ko" target="_blank" rel="noopener noreferrer">YouTube</a></figcaption></figure>
-          <figure><div class="instagram-slot"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DdgCfmduC_r/" data-instgrm-version="14" style="background:#fff;border:0;border-radius:3px;margin:0;width:100%;min-width:0;max-width:540px"><a class="instagram-fallback" href="https://www.instagram.com/reel/DdgCfmduC_r/" target="_blank" rel="noopener noreferrer" style="color:#161616">Žiūrėti Instagram: Vaikystės kasetės</a></blockquote></div><figcaption><strong>Vaikystės kasetės</strong> Senų kasetinių įrašų perdirbimas į noise. <a href="https://www.instagram.com/reel/DdgCfmduC_r/" target="_blank" rel="noopener noreferrer">Instagram</a></figcaption></figure>
-          <figure><div class="instagram-slot"><blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DXgksfVDdFP/" data-instgrm-version="14" style="background:#fff;border:0;border-radius:3px;margin:0;width:100%;min-width:0;max-width:540px"><a class="instagram-fallback" href="https://www.instagram.com/reel/DXgksfVDdFP/" target="_blank" rel="noopener noreferrer" style="color:#161616">Žiūrėti Instagram: Kontaktinis mikrofonas + MPC Live II</a></blockquote></div><figcaption><strong>Kontaktinis mikrofonas + MPC Live II</strong> Improvizacija sempluojant garsus kontaktiniu mikrofonu. <a href="https://www.instagram.com/reel/DXgksfVDdFP/" target="_blank" rel="noopener noreferrer">Instagram</a></figcaption></figure>
+          <figure><iframe class="short" src="https://www.youtube-nocookie.com/embed/a9RrTkb_xeU" title="Vaikystės kasetės" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe><figcaption><strong>Vaikystės kasetės</strong> Senų kasetinių įrašų perdirbimas į noise. <a href="https://www.youtube.com/shorts/a9RrTkb_xeU" target="_blank" rel="noopener noreferrer">YouTube</a></figcaption></figure>
+          <figure><iframe class="short" src="https://www.youtube-nocookie.com/embed/5vgDY5QyUxk" title="Kontaktinis mikrofonas + MPC Live II" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe><figcaption><strong>Kontaktinis mikrofonas + MPC Live II</strong> Improvizacija sempluojant garsus kontaktiniu mikrofonu. <a href="https://www.youtube.com/shorts/5vgDY5QyUxk" target="_blank" rel="noopener noreferrer">YouTube</a></figcaption></figure>
         </div>
         <p class="intro" style="margin-top:1.5rem">Daugiau tokių bandymų rasi mano <a href="https://www.instagram.com/dom.neura/" target="_blank" rel="noopener noreferrer">Instagram</a> ir <a href="https://www.youtube.com/@niaurus" target="_blank" rel="noopener noreferrer">YouTube</a>, o daugiau mano išleistos muzikos – <a href="/dominykas-niaura">pagrindiniame kūrybos puslapyje</a>.</p>
       </section>
 
       <section id="kontaktai">
         <h2>Susitikime?</h2>
-        <p class="intro">Susitinkam Vilniuje. Gali atsinešti savo instrumentą arba naudotis manaisiais.</p>
         <!-- Proposed rate; confirm before launch. -->
         <dl class="info"><div><dt>Trukmė</dt><dd>90 min.</dd></div><div><dt>Vieno susitikimo kaina</dt><dd>40 €</dd></div><div><dt>Vieta</dt><dd>Vilnius</dd></div></dl>
         <p class="intro">Parašyk kelis žodžius apie save ir tai, kas domina. Nebūtina turėti gerai suformuluoto tikslo. Galime jį suformuluoti kartu.</p>
-        <div class="actions"><a class="button" href="https://www.instagram.com/dom.neura/" target="_blank" rel="noopener noreferrer">Parašyti per Instagram</a><button class="button secondary" type="button" id="copy-email">Kopijuoti el. pašto adresą</button></div>
-        <p class="small email-address" id="email-address" style="margin-top:.7rem">dominykas.niaura@gmail.com</p>
+        <div class="actions"><a class="button" href="https://www.instagram.com/dom.neura/" target="_blank" rel="noopener noreferrer">Parašyti per Instagram</a><button class="button secondary email-copy" type="button" id="copy-email" aria-label="Kopijuoti el. pašto adresą dominykas.niaura@gmail.com"><svg class="copy-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="4" width="8" height="4" rx="1"/><path d="M8 6H5v15h14V6h-3"/></svg><span class="email-address" id="email-address">dominykas.niaura@gmail.com</span></button></div>
         <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
       </section>
     </main>
-    <footer><a href="/">dominykasniaura.lt</a><span class="email-address">dominykas.niaura@gmail.com</span></footer>
+    <footer><a href="/">dominykasniaura.lt</a></footer>
   </div>
-  <script async src="https://www.instagram.com/embed.js"></script>
   <script>
     document.getElementById('copy-email').addEventListener('click', async function () {
       const address = document.getElementById('email-address');
