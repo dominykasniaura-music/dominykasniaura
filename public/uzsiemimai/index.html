@@ -104,6 +104,13 @@
     .copy-status:empty{min-height:0;margin:0}
     @media(max-width:540px){.hero h1{font-size:1.15rem}.topics summary{gap:.55rem}.topics ul{margin-left:.8rem}.email-copy{font-size:.88rem!important}}
       .step-heading{display:flex;align-items:center;gap:.6rem;margin-bottom:.5rem;color:var(--accent)}.step-icon{flex:none}.step-heading .stepnum{margin:0}
+      .page-nav{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.2rem 1.35rem;padding:.85rem 0;border-bottom:1px solid var(--line)}
+    .page-nav a{font-size:.82rem;font-weight:500;line-height:1.5;text-decoration:none;color:var(--muted);padding:.3rem 0;white-space:nowrap}
+    .page-nav a:hover,.page-nav a:focus-visible{color:var(--text);text-decoration:underline}
+    .hero-bio{max-width:47rem;margin:1.4rem auto 0;color:var(--muted);text-align:left}
+    .hero-bio strong{color:var(--text);font-weight:600}
+    .hero-bio p+p{margin-top:.65rem}
+    @media(max-width:540px){.page-nav{justify-content:flex-start;gap:.1rem 1rem;padding:.55rem 0}.page-nav a{font-size:.8rem;padding:.35rem 0}.hero-bio{margin-top:1rem}}
   </style>
 </head>
 <body>
@@ -112,13 +119,27 @@
       <a class="brand" href="/">dominykas niaura</a>
       <div class="header-actions"><a class="small" href="#kontaktai">Susisiekime</a><nav class="languages" aria-label="Puslapio kalba"><span class="lang" aria-current="page"><span aria-hidden="true">🇱🇹</span> LT</span><span class="lang" lang="en" aria-disabled="true" title="English version coming later"><span aria-hidden="true">🇬🇧</span> EN</span></nav></div>
     </header>
+    <nav class="page-nav" aria-label="Puslapio skiltys">
+      <a href="#keliai">Užsiėmimų formatai</a>
+      <a href="#temos">Temos</a>
+      <a href="#zanrai">Žanrai</a>
+      <a href="#aparatura">Aparatūra</a>
+      <a href="#pirmas">Pirmasis susitikimas</a>
+      <a href="#muzika">Mano kūryba</a>
+      <a href="#kontaktai">Kaina ir kontaktai</a>
+    </nav>
     <main>
       <section class="hero">
         <img class="hero-photo" src="./uzsiemimai.jpg" alt="Dominykas Niaura su elektrine gitara gyvo pasirodymo metu" width="1280" height="853" fetchpriority="high" onerror="this.hidden=true;this.style.display='none'">
         <!-- Working headline and offer name: subject to editorial review. -->
         <p class="eyebrow">Individualios alternatyvios muzikos pamokos</p>
         <h1><span>Nori išmokti gitara groti netradiciškai?</span><span>Užvesti ant kelio grojant elektronikos aparatais?</span><span>Gal šiaip strigai?</span></h1>
-        <p class="intro">Susitinkam dviese ir paieškosim įdomių grojimo galimybių. Mokymosi planą sudarytume tau pagal tavo muzikinį skonį, patirtį ir tai, ką nori išmokti ar sukurti.</p>
+        <div class="hero-bio" id="apie-mane">
+          <p><strong>Labas, aš Dominykas. Muzika užsiimu jau 22 metus.</strong></p>
+          <p>Per tą laiką grojau orkestre, įvairiose grupėse, solo ir kaip didžėjus. Pasirodžiau „Velnio akmens“, „Yaga Gathering“, „Loftas Fest“, „Postcosmos“ festivaliuose, „Minimal Mondays“ ir kituose renginiuose.</p>
+          <p>Prodiusuoju kitų atlikėjų kūrybą, kuriu garso takelius, esu vienas iš nepriklausomo radijo „estakada99“ įkūrėjų.</p>
+          <p>Kviečiu į individualius muzikos užsiėmimus, kur sukaupta patirtimi ir atrastais kūrybos metodais mielai pasidalinčiau su tavimi.</p>
+        </div>
         <div class="actions"><a class="button" href="#keliai">Kaip tai vyktų?</a><a href="#muzika">Paklausyti mano muzikos</a></div>
         <div class="facts"><span>Vilniuje, gyvai</span><span>90 min.</span><span>Individualiai</span><span>Lietuvių arba anglų kalba / <span lang="en">Lithuanian or English</span></span></div>
       </section>
@@ -239,9 +260,8 @@
       </section>
 
       <section id="muzika">
-        <p class="eyebrow">Apie mane</p>
         <h2>Kaip aš pats muzikuoju?</h2>
-        <p class="intro">Esu Dominykas Niaura. Kuriu ir leidžiu muziką, groju gyvai, kuriu garso takelius bei dirbu prie kitų atlikėjų muzikos. Mano muzikoje dažnai susitinka gitara, ambientas, elektronika, dub ir aplinkos įrašai. Kuriu tiek kompiuteriu, tiek be jo.</p>
+        <p class="intro">Mano muzikoje dažnai susitinka gitara, ambientas, elektronika, dub ir aplinkos įrašai. Kuriu tiek kompiuteriu, tiek be jo.</p>
         <p class="intro">Kad nereikėtų visko įsivaizduoti iš teksto, štai keli pavyzdžiai:</p>
         <div class="videos">
           <figure><iframe src="https://www.youtube-nocookie.com/embed/Oo6qtNCFh98" title="Pož(i)eminiai skaitymai XIII" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe><figcaption><strong>Pož(i)eminiai skaitymai XIII</strong> Gyvai atliekamas garso takelis poezijai.</figcaption></figure>
