@@ -124,6 +124,10 @@
     .section-num{font-size:.55em;letter-spacing:.06em;font-weight:500;color:var(--accent);flex:none;font-variant-numeric:tabular-nums}
     @media(max-width:850px){.gear-grid{columns:2}}
     @media(max-width:540px){.gear-grid{columns:1}}
+      .photo-footer{display:flex;flex-direction:column;align-items:stretch;gap:1rem;padding-top:1.4rem}
+    .footer-photo{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 80%;border-radius:.9rem}
+    .photo-footer>a{align-self:center}
+    @media(max-width:540px){.footer-photo{aspect-ratio:4/5;object-position:center 70%}}
   </style>
 </head>
 <body>
@@ -149,7 +153,7 @@
         <h1>Nori išbandyti netradicines grojimo gitara technikas, išmokti groti elektroninės muzikos instrumentais ar atrasti naujų kūrybos būdų?</h1>
         <div class="hero-bio" id="apie-mane">
           <p>Labas, aš Dominykas. Muzika užsiimu jau 22 metus.</p>
-          <p>Per tą laiką grojau orkestre, įvairiose grupėse, solo ir kaip didžėjus. Pasirodžiau „Velnio akmens“, „Yaga Gathering“, „Loftas Fest“, „Postcosmos“ festivaliuose, „Minimal Mondays“ ir kituose renginiuose.</p>
+          <p>Per tą laiką grojau orkestre, įvairiose grupėse, solo ir kaip didžėjus. Pasirodžiau „Devilstone“, „Yaga Gathering“, „Loftas Fest“, „Postcosmos“ festivaliuose, „Minimal Mondays“ ir kituose renginiuose.</p>
           <p>Prodiusuoju kitų atlikėjų kūrybą, kuriu garso takelius, esu vienas iš nepriklausomo radijo „estakada99“ įkūrėjų.</p>
           <p>Kviečiu į individualius muzikos užsiėmimus, kur sukaupta patirtimi ir atrastais kūrybos metodais mielai pasidalinčiau su tavimi.</p>
         </div>
@@ -228,8 +232,8 @@
           <details>
             <summary><svg class="topic-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 10a6 6 0 1 1 12 0c0 4-4 4-4 8a2.5 2.5 0 0 1-5 0M9 10a3 3 0 0 1 6 0c0 2-2 2-2 4"/></svg><span>Aptarti ir išbandyti muzikines idėjas</span><span class="topic-toggle" aria-hidden="true"></span></summary>
             <ul>
-              <li>Kartu perklausyti kūrinį, aranžuotę ar miksą ir pasikalbėti apie tai, kas veikia, o kas ne.</li>
-              <li>Gauti atsiliepimų apie albumą, projekto idėją ar meninę kryptį.</li>
+              <li>Kartu perklausyti tavo kūrinį, aranžuotę ar miksą ir pasikalbėti apie tai, kas veikia, o kas ne.</li>
+              <li>Pažvelgti į tavo albumą, projekto idėją ar meninę kryptį iš šalies ir aptarti, kur judėti toliau.</li>
               <li>Pasitarti dėl konkretaus muzikinio ar techninio galvosūkio.</li>
               <li>Pažaisti muzikinėmis idėjomis, pagroti kartu ir pasižiūrėti, kas nutiks.</li>
             </ul>
@@ -239,7 +243,7 @@
 
       <section id="zanrai">
         <h2><span class="section-num" aria-hidden="true">03</span><span>Kokia muzika?</span></h2>
-        <p class="intro">Štai muzikos teritorijos, kuriose dažniausiai pats sukuosi ir kurias mielai patyrinėčiau kartu su tavimi. Jei tavo mėgstama muzika gyvena kažkur tarp jų, juo įdomiau:</p>
+        <p class="intro">Dažniausiai sukuosi šiose muzikos teritorijose ir mielai jas patyrinėčiau kartu su tavimi. Jei tavo mėgstama muzika gyvena kažkur tarp jų, juo įdomiau:</p>
         <ul class="genres"><li>dream pop</li><li>shoegaze</li><li>slowcore</li><li>post-rock</li><li>post-punk</li><li>ambient</li><li>drone</li><li>noise</li><li>field recordings</li><li>electroacoustic music</li><li>experimental electronic</li><li>original soundtracks for cinema</li><li>lo-fi</li><li>trip-hop</li><li>downtempo</li><li>experimental rap</li><li>dub</li><li>dub techno</li><li>deep house</li><li>leftfield house</li></ul>
       </section>
 
@@ -273,7 +277,7 @@
 
       <section id="muzika">
         <h2><span class="section-num" aria-hidden="true">06</span><span>Kaip aš pats muzikuoju?</span></h2>
-        <p class="intro">Mano muzikoje dažnai susitinka gyvi instrumentai, elektronika ir aplinkos įrašai. Mėgstu eksperimentuoti. Štai keli pavyzdžiai:</p>
+        <p class="intro">Mano muzikoje dažnai susitinka gyvi instrumentai, elektronika ir aplinkos įrašai. Mėgstu eksperimentuoti su garsais ir ieškoti netikėtų jų derinių. Keli pavyzdžiai:</p>
         <div class="videos">
           <figure><iframe src="https://www.youtube-nocookie.com/embed/Oo6qtNCFh98" title="Pož(i)eminiai skaitymai XIII" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe><figcaption><strong>Pož(i)eminiai skaitymai XIII</strong> Gyvai atliekamas garso takelis poezijai.</figcaption></figure>
           <figure><iframe src="https://www.youtube-nocookie.com/embed/ceW6QXY_Qdw" title="OP–XY + SP-404MKII" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe><figcaption><strong>OP–XY + SP-404MKII</strong> Naivi melodija pamažu virsta dronu.</figcaption></figure>
@@ -289,7 +293,7 @@
 
       <section id="kontaktai">
         <h2><span class="section-num" aria-hidden="true">07</span><span>Susitinkam?</span></h2>
-        <p class="intro">Jei tave sudomino paminėtos temos, žanrai, aparatūra ar mano stilius – šie individualūs alternatyvios muzikos užsiėmimai kaip tik tau!</p>
+        <p class="intro">Jei tave sudomino paminėtos temos, žanrai, aparatūra ar mano stilius – šie individualūs alternatyvios muzikos užsiėmimai kaip tik tau.</p>
         <!-- Proposed rate; confirm before launch. -->
         <dl class="info"><div><dt>Trukmė</dt><dd>90 min.</dd></div><div><dt>Vieno susitikimo kaina</dt><dd>40 €</dd></div><div><dt>Vieta</dt><dd>Vilnius</dd></div></dl>
         <p class="intro">Parašyk kelis žodžius apie save ir tai, kas domina. Nebūtina turėti gerai suformuluoto tikslo. Galime jį suformuluoti kartu.</p>
@@ -297,7 +301,7 @@
         <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
       </section>
     </main>
-    <footer><a href="/">dominykasniaura.lt</a></footer>
+    <footer class="photo-footer"><img class="footer-photo" src="./footer.jpg" alt="Jauki muzikos klausymosi erdvė su gitaromis, patefonu ir kolonėlėmis" loading="lazy" decoding="async"><a href="/">dominykasniaura.lt</a></footer>
   </div>
   <script>
     document.getElementById('copy-email').addEventListener('click', async function () {
