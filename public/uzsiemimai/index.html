@@ -145,7 +145,7 @@
     @media(max-width:540px){.hero-image .hero-photo{max-height:260px}.hero-content .actions .button{font-size:.84rem}}
       /* Mobile-only hero: lead with the offer, photo and calls to action. */
     @media(max-width:760px){
-      .hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"eyebrow" "headline" "tagline" "photo" "actions" "facts" "bio";gap:.75rem;padding:1.15rem 0 1.5rem}
+      .hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"eyebrow" "headline" "photo" "actions" "facts" "bio";gap:.75rem;padding:1.15rem 0 1.5rem}
       .hero-content{display:contents}
       .hero-content>.eyebrow{grid-area:eyebrow;margin:0;font-size:.7rem;letter-spacing:.09em}
       .hero-content>h1{grid-area:headline;margin:0;font-size:clamp(1.25rem,4.4vw,1.65rem);line-height:1.3;text-wrap:pretty}
@@ -165,7 +165,6 @@
       .hero-content>.actions .button{flex-basis:100%}
       .hero-content>h1{font-size:1.25rem}
     }
-      .hero-tagline{color:var(--accent);font-size:.98rem;line-height:1.45;margin:0 0 .65rem}
     .audience-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;margin-top:1.25rem}
     .audience-item{display:flex;align-items:flex-start;gap:.75rem;padding-top:1rem;border-top:1px solid var(--line)}
     .audience-item svg{flex:none;color:var(--accent)}
@@ -195,7 +194,7 @@
     .form-status:empty{display:none}
     .contact-form .button{min-height:44px}
     .contact-form button:disabled{opacity:.55;cursor:not-allowed}
-    @media(max-width:760px){.hero-content>.hero-tagline{grid-area:tagline;margin:0;font-size:.95rem}.audience-grid{grid-template-columns:1fr;gap:.7rem}.videos.vertical{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}.videos.vertical figure{width:100%;min-width:0}.videos.vertical .video-preview.short{aspect-ratio:9/12}.videos.vertical figcaption{font-size:.82rem;overflow-wrap:anywhere}.video-play{width:2.7rem;height:2.7rem}.contact-form{padding:1rem}.contact-form .button{width:100%}}
+    @media(max-width:760px){.audience-grid{grid-template-columns:1fr;gap:.7rem}.videos.vertical{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}.videos.vertical figure{width:100%;min-width:0}.videos.vertical .video-preview.short{aspect-ratio:9/12}.videos.vertical figcaption{font-size:.82rem;overflow-wrap:anywhere}.video-play{width:2.7rem;height:2.7rem}.contact-form{padding:1rem}.contact-form .button{width:100%}}
       /* Meeting stages: a single connected timeline with existing icons. */
     .steps{grid-template-columns:1fr;gap:0;max-width:51rem}
     .steps li{position:relative;padding:.15rem 0 1.5rem 3.2rem;border-top:0;min-height:3rem}
@@ -231,9 +230,8 @@
     <main>
       <section class="hero">
         <div class="hero-content">
-          <p class="eyebrow">Individualūs alternatyvios muzikos užsiėmimai</p>
+          <p class="eyebrow">Individualūs nišinės muzikos užsiėmimai</p>
           <h1>Nori išmokti netradicinių gitaros technikų, groti elektroninės muzikos instrumentais ar atrasti naujų kūrybos būdų?</h1>
-          <p class="hero-tagline">Tiems, kuriems artima nišinė muzika.</p>
           <div class="hero-bio" id="apie-mane">
             <p>Labas, aš Dominykas ir muzika užsiimu jau 22 metus.</p>
             <p>Per tą laiką grojau orkestre, įvairiose grupėse, solo ir kaip didžėjus. Pasirodžiau įvairiuose festivaliuose („Devilstone“, „Yaga Gathering“, „Loftas Fest“, „Postcosmos“), elektroninės muzikos renginiuose („Minimal Mondays“), poezijos ir kituose kultūriniuose renginiuose.</p>
@@ -356,7 +354,7 @@
 
       <section id="aparatura">
         <h2><span class="section-num" aria-hidden="true">05</span><span>Kokią aparatūrą galėtume naudoti?</span></h2>
-        <p class="intro">Jei smalsu, kaip veikia vienas ar kitas aparatas, nebūtina jo iškart pirkti – galbūt jį jau turiu savo kolekcijoje. Štai keletas instrumentų ir aparatų, kuriuos galėtume išbandyti per užsiėmimus (sąrašas nebaigtinis):</p>
+        <p class="intro">Jei smalsu, kaip veikia vienas ar kitas aparatas – galbūt jį jau turiu savo kolekcijoje. Štai keletas daiktų, kuriuos galėtume išbandyti per užsiėmimus (sąrašas nebaigtinis):</p>
         <details class="gear-disclosure">
           <summary><span class="gear-show">Peržiūrėti aparatūros sąrašą</span><span class="gear-hide">Suskleisti aparatūros sąrašą</span><span class="gear-arrow" aria-hidden="true"></span></summary>
           <div class="gear-grid">
@@ -375,7 +373,7 @@
         <h2><span class="section-num" aria-hidden="true">06</span><span>Kaip atrodo pirmasis susitikimas?</span></h2>
         <ol class="steps">
           <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 11a7 7 0 0 1-7 7H8l-4 3v-5a7 7 0 0 1-1-5 7 7 0 0 1 7-7h3a7 7 0 0 1 7 7Z"/><path d="M8 10h7m-7 4h4"/></svg></div><strong>Susipažįstame ir pasiklausome.</strong> Kalbamės apie tavo patirtį, muzikinius pomėgius, norus, turimus įrankius. Pasiklausome muzikos, kurią mėgsti ir kuri tave įkvepia, o jei turi ką parodyti – ir tavo kūrybos.</li>
-          <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14m5-14v14m5-14v14M9 5v8m5-8v8m5-8v8"/></svg></div><strong>Rankos ant instrumentų.</strong> Pagrojame, išbandome vieną kitą įrenginį ar techniką. Man tai padės suprasti, nuo ko verta pradėti, tau – pažinti mano darbo būdus.</li>
+          <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14m5-14v14m5-14v14M9 5v8m5-8v8m5-8v8"/></svg></div><strong>Rankos ant instrumentų.</strong> Pagrojame, išbandome vieną kitą įrenginį ar techniką. Man tai padės suprasti, nuo ko verta pradėti, o tau – pažinti mano darbo būdus.</li>
           <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m13 3 8 8-10 10H3v-8L13 3Zm-6 10 4 4m-8 4 5-5"/></svg></div><strong>Kuriame kartu.</strong> Čia pat imamės nedidelės kūrybinės užduoties. Tai gali būti naujas eskizas arba bandymas išjudinti tavo jau pradėtą kūrinį.</li>
           <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h5a3 3 0 0 0 0-6h-2a3 3 0 0 1 0-6h5"/></svg></div><strong>Susidėliojame mokymosi planą.</strong> Aptariame, kas užkabino, numatome tolesnių susitikimų kryptį ir užduotį iki kito karto.</li>
         </ol>
@@ -391,7 +389,7 @@
         </div>
         <div class="videos vertical">
           <figure><a class="video-preview short" href="https://www.youtube.com/watch?v=B465WBVGGg0" data-video="B465WBVGGg0" data-title="Groju gyvai Klaipėdoje" data-vertical="true" aria-label="Peržiūrėti: Groju gyvai Klaipėdoje" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/B465WBVGGg0/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="video-play" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></a><figcaption><strong>Groju gyvai Klaipėdoje</strong> Gitaros live looping.</figcaption></figure>
-          <figure><a class="video-preview short" href="https://www.youtube.com/watch?v=d-TLgIFx1Ko" data-video="d-TLgIFx1Ko" data-title="Dainuoju į stiklainį" data-vertical="true" aria-label="Peržiūrėti: Dainuoju į stiklainį" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/d-TLgIFx1Ko/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="video-play" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></a><figcaption><strong>Dainuoju į stiklainį</strong> Balso įrašymas kontaktiniu mikrofonu.</figcaption></figure>
+          <figure><a class="video-preview short" href="https://www.youtube.com/watch?v=d-TLgIFx1Ko" data-video="d-TLgIFx1Ko" data-title="Stiklainis + kontaktinis mikrofonas" data-vertical="true" aria-label="Peržiūrėti: Stiklainis + kontaktinis mikrofonas" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/d-TLgIFx1Ko/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="video-play" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></a><figcaption><strong>Stiklainis + kontaktinis mikrofonas</strong> Improvizuoju lo-fi kompoziciją.</figcaption></figure>
           <figure><a class="video-preview short" href="https://www.youtube.com/watch?v=a9RrTkb_xeU" data-video="a9RrTkb_xeU" data-title="Vaikystės kasečių eksperimentas" data-vertical="true" aria-label="Peržiūrėti: Vaikystės kasečių eksperimentas" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/a9RrTkb_xeU/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="video-play" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></a><figcaption><strong>Vaikystės kasečių eksperimentas</strong> Senų įrašų perdirbimas į triukšmą.</figcaption></figure>
           <figure><a class="video-preview short" href="https://www.youtube.com/watch?v=5vgDY5QyUxk" data-video="5vgDY5QyUxk" data-title="Kontaktinis mikrofonas + MPC Live II" data-vertical="true" aria-label="Peržiūrėti: Kontaktinis mikrofonas + MPC Live II" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/5vgDY5QyUxk/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="video-play" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></a><figcaption><strong>Kontaktinis mikrofonas + MPC Live II</strong> Improvizacija įrašinėjant keistus garsus.</figcaption></figure>
         </div>
@@ -424,10 +422,10 @@
       <section id="duk">
         <h2><span class="section-num" aria-hidden="true">09</span><span>Dažniausiai užduodami klausimai</span></h2>
         <div class="faq-list">
-          <details><summary><span>Ar galiu ateiti, jei niekada anksčiau nekūriau muzikos?</span><span class="topic-toggle" aria-hidden="true"></span></summary><p>Žinoma. Pradėsim nuo pradžių ir susidėliosim žingsnius taip, kad galėtum kryptingai artėti prie savo mėgstamos muzikos skambesio. Užuot pirmiausia mokęsi visų pagrindų ir teorijos, judėsim greičiau prie to, kas tau įdomu. Manau, kad jausdamas pasitenkinimą šia veikla iš jos daugiau ir pasiimsi.</p></details>
+          <details><summary><span>Ar galiu ateiti, jei niekada anksčiau nekūriau muzikos?</span><span class="topic-toggle" aria-hidden="true"></span></summary><p>Žinoma. Pradėsim nuo pradžių ir susidėliosim žingsnius taip, kad galėtum kryptingai artėti prie savo mėgstamos muzikos skambesio. Nereikės iš pradžių išmokti visų pagrindų ir teorijos – greičiau pereisim prie to, kas tau įdomu. Manau, kad jausdamas pasitenkinimą šia veikla iš jos daugiau ir pasiimsi.</p></details>
           <details><summary><span>Ar turiu turėti savo instrumentą ar aparatūrą?</span><span class="topic-toggle" aria-hidden="true"></span></summary><p>Nebūtinai. Nors norint tobulėti anksčiau ar vėliau reiktų įsigyti savo muzikinį įrankį (tai gali būti tiesiog kompiuteris su muzikos kūrimo programa), pradėti galime naudodamiesi mano įrankiais.</p></details>
           <details><summary><span>Ar galiu atsinešti savo instrumentus ir aparatūrą?</span><span class="topic-toggle" aria-hidden="true"></span></summary><p>Taip, jei turi savo prietaisų, kuriuos nori įdarbinti, atsinešk juos su savimi ir ieškosime būdų, kaip geriausiai juos panaudoti.</p></details>
-          <details><summary><span>Kurioje Vilniaus dalyje vyksta užsiėmimai?</span><span class="topic-toggle" aria-hidden="true"></span></summary><p>Kol kas susitinkam Vilkpėdėje!</p></details>
+          <details><summary><span>Kurioje Vilniaus dalyje vyksta užsiėmimai?</span><span class="topic-toggle" aria-hidden="true"></span></summary><p>Kol kas susitikimai vyksta Vilkpėdės rajone!</p></details>
           <details><summary><span>Kaip dažnai reikėtų susitikti?</span><span class="topic-toggle" aria-hidden="true"></span></summary><p>Tai priklauso nuo išsikeltų tikslų ir to, kaip greitai nori pasiekti rezultatų. Dažniausiai vis tiek reikia skirti laiko savarankiškam darbui, kad galėtum tobulėti.</p></details>
           <details><summary><span>Ar užsiėmimai gali vykti nuotoliniu būdu?</span><span class="topic-toggle" aria-hidden="true"></span></summary><p>Tikiu, kad gyvai dirbti efektyviau, bet jei neturi galimybės susitikti gyvai, galim susitarti dėl nuotolinių susitikimų ir aptarti, kaip tai veiktų.</p></details>
         </div>
