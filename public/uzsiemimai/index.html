@@ -129,28 +129,43 @@
     .photo-footer>a{align-self:center}
     @media(max-width:540px){.footer-photo{max-height:none}}
       .page-nav{margin:1rem 0 0;border-top:1px solid var(--line)}
+      /* Desktop hero: photo and text share the first viewport. */
+    .hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.18fr);grid-template-areas:"photo content";gap:clamp(1.4rem,3vw,2.4rem);align-items:stretch;padding:1.65rem 0 1.4rem}
+    .hero-content{grid-area:content;min-width:0;align-self:center}
+    .hero-image{grid-area:photo;position:relative;min-width:0;min-height:0;overflow:hidden;border-radius:.9rem}
+    .hero-image .hero-photo{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;object-position:center 45%;margin:0}
+    .hero-content .eyebrow{margin-bottom:.55rem;font-size:.73rem}
+    .hero-content h1{font-size:clamp(1.3rem,2.15vw,1.85rem);line-height:1.3;text-align:left;max-width:none;margin:0 0 .8rem;text-wrap:pretty}
+    .hero-content .hero-bio{margin:.8rem 0 0;max-width:none;font-size:.94rem;line-height:1.55}
+    .hero-content .hero-bio p+p{margin-top:.5rem}
+    .hero-content .actions{gap:.5rem .7rem;margin-top:1rem}
+    .hero-content .actions .button{font-size:.88rem;padding:.62rem .95rem}
+    .hero-content .facts{gap:.25rem .85rem;font-size:.8rem;margin-top:.85rem}
+    @media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"content" "photo";gap:1.2rem;padding:1.3rem 0 1.4rem}.hero-content h1{font-size:clamp(1.35rem,4.5vw,1.8rem)}.hero-content .hero-bio{font-size:.96rem}.hero-image .hero-photo{position:static;height:auto;max-height:410px}.hero-image{min-height:0}}
+    @media(max-width:540px){.hero-image .hero-photo{max-height:260px}.hero-content .actions .button{font-size:.84rem}}
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
       <a class="brand" href="/">dominykas niaura</a>
-      <div class="header-actions"><a class="small" href="#kontaktai">Susisiekime</a><nav class="languages" aria-label="Puslapio kalba"><span class="lang" aria-current="page"><span aria-hidden="true">🇱🇹</span> LT</span><span class="lang" lang="en" aria-disabled="true" title="English version coming later"><span aria-hidden="true">🇬🇧</span> EN</span></nav></div>
+      <div class="header-actions"><a class="small" href="#kontaktai">Susitinkam?</a><nav class="languages" aria-label="Puslapio kalba"><span class="lang" aria-current="page"><span aria-hidden="true">🇱🇹</span> LT</span><span class="lang" lang="en" aria-disabled="true" title="English version coming later"><span aria-hidden="true">🇬🇧</span> EN</span></nav></div>
     </header>
     <main>
       <section class="hero">
-        <img class="hero-photo" src="./uzsiemimai.jpg" alt="Dominykas Niaura su elektrine gitara gyvo pasirodymo metu" width="1280" height="853" fetchpriority="high" onerror="this.hidden=true;this.style.display='none'">
-        <!-- Working headline and offer name: subject to editorial review. -->
-        <p class="eyebrow">Individualūs alternatyvios muzikos užsiėmimai</p>
-        <h1>Nori išmokti netradicinių gitaros technikų, groti elektroninės muzikos instrumentais ar atrasti naujų kūrybos būdų?</h1>
-        <div class="hero-bio" id="apie-mane">
-          <p>Labas, aš Dominykas. Muzika užsiimu jau 22 metus.</p>
-          <p>Per tą laiką grojau orkestre, įvairiose grupėse, solo ir kaip didžėjus. Pasirodžiau „Devilstone“, „Yaga Gathering“, „Loftas Fest“, „Postcosmos“ festivaliuose, „Minimal Mondays“, poezijos ir kituose renginiuose.</p>
-          <p>Labiausiai mane domina nišinė muzika ir netradiciniai jos kūrimo būdai. Prodiusuoju kitų atlikėjų kūrybą, kuriu garso takelius reklamoms ir filmams, esu vienas iš nepriklausomo radijo „estakada99“ įkūrėjų.</p>
-          <p>Kviečiu į individualius muzikos užsiėmimus, kur sukaupta patirtimi ir atrastais kūrybos metodais mielai pasidalinčiau su tavimi.</p>
+        <div class="hero-content">
+          <p class="eyebrow">Individualūs alternatyvios muzikos užsiėmimai</p>
+          <h1>Nori išmokti netradicinių gitaros technikų, groti elektroninės muzikos instrumentais ar atrasti naujų kūrybos būdų?</h1>
+          <div class="hero-bio" id="apie-mane">
+            <p>Labas, aš Dominykas ir muzika užsiimu jau 22 metus.</p>
+            <p>Per tą laiką grojau orkestre, įvairiose grupėse, solo ir kaip didžėjus. Pasirodžiau įvairiuose festivaliuose („Devilstone“, „Yaga Gathering“, „Loftas Fest“, „Postcosmos“), elektroninės muzikos renginiuose („Minimal Mondays“), poezijos ir kituose kultūriniuose renginiuose.</p>
+            <p>Labiausiai mane domina nišinė muzika ir netradiciniai jos kūrimo būdai. Prodiusuoju kitų atlikėjų kūrybą, kuriu garso takelius reklamoms ir filmams, esu vienas iš nepriklausomo radijo „estakada99“ įkūrėjų.</p>
+            <p>Kviečiu į individualius muzikos užsiėmimus, kur sukaupta patirtimi ir atrastais kūrybos metodais mielai pasidalinčiau su tavimi.</p>
+          </div>
+          <div class="actions"><a class="button" href="#keliai">Kaip tai vyktų?</a><a class="button secondary" href="#muzika">Paklausyti mano muzikos</a></div>
+          <div class="facts"><span>Vilniuje, gyvai</span><span>90 min.</span><span>Individualiai</span><span>Lietuvių arba anglų kalba / <span lang="en">Lithuanian or English</span></span></div>
         </div>
-        <div class="actions"><a class="button" href="#keliai">Kaip tai vyktų?</a><a class="button secondary" href="#muzika">Paklausyti mano muzikos</a></div>
-        <div class="facts"><span>Vilniuje, gyvai</span><span>90 min.</span><span>Individualiai</span><span>Lietuvių arba anglų kalba / <span lang="en">Lithuanian or English</span></span></div>
+        <div class="hero-image"><img class="hero-photo" src="./uzsiemimai.jpg" alt="Dominykas Niaura su elektrine gitara gyvo pasirodymo metu" width="1280" height="853" fetchpriority="high" onerror="this.hidden=true;this.style.display='none'"></div>
       </section>
 
       <nav class="page-nav" aria-label="Puslapio skiltys">
@@ -164,7 +179,7 @@
       </nav>
 
       <section id="keliai">
-        <h2><span class="section-num" aria-hidden="true">01</span><span>Pilną programą ar vienam kartui?</span></h2>
+        <h2><span class="section-num" aria-hidden="true">01</span><span>Kokį užsiėmimų formatą pasirinkti?</span></h2>
         <div class="paths">
           <article class="path primary">
             <p class="eyebrow">01 · Pagrindinis formatas</p>
@@ -245,13 +260,13 @@
       </section>
 
       <section id="zanrai">
-        <h2><span class="section-num" aria-hidden="true">03</span><span>Kokia muzika?</span></h2>
+        <h2><span class="section-num" aria-hidden="true">03</span><span>Kokius muzikos žanrus galėtume tyrinėti?</span></h2>
         <p class="intro">Dažniausiai sukuosi šiose muzikos teritorijose ir mielai jas patyrinėčiau kartu su tavimi. Jei tavo mėgstama muzika gyvena kažkur tarp jų, juo įdomiau:</p>
         <ul class="genres"><li>ambient</li><li>drone</li><li>field recordings</li><li>electroacoustic music</li><li>original soundtracks for cinema</li><li>noise</li><li>experimental electronic</li><li>idm</li><li>downtempo</li><li>trip-hop</li><li>lo-fi</li><li>experimental rap</li><li>dub</li><li>dubstep</li><li>jungle</li><li>drum’n’bass</li><li>dub techno</li><li>deep house</li><li>leftfield house</li><li>indie</li><li>post-punk</li><li>dream pop</li><li>shoegaze</li><li>slowcore</li><li>post-rock</li><li>math rock</li><li>midwest emo</li></ul>
       </section>
 
       <section id="aparatura">
-        <h2><span class="section-num" aria-hidden="true">04</span><span>Ką galėtume naudoti?</span></h2>
+        <h2><span class="section-num" aria-hidden="true">04</span><span>Kokią aparatūrą galėtume naudoti?</span></h2>
         <p class="intro">Jei smalsu, kaip veikia vienas ar kitas aparatas, nebūtina jo iškart pirkti – galbūt jį jau turiu savo kolekcijoje. Štai keletas instrumentų ir aparatų, kuriuos galėtume išbandyti per užsiėmimus (sąrašas nebaigtinis):</p>
         <details class="gear-disclosure">
           <summary><span class="gear-show">Peržiūrėti aparatūros sąrašą</span><span class="gear-hide">Suskleisti aparatūros sąrašą</span><span class="gear-arrow" aria-hidden="true"></span></summary>
@@ -271,15 +286,15 @@
         <h2><span class="section-num" aria-hidden="true">05</span><span>Kaip atrodo pirmasis susitikimas?</span></h2>
         <ol class="steps">
           <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 11a7 7 0 0 1-7 7H8l-4 3v-5a7 7 0 0 1-1-5 7 7 0 0 1 7-7h3a7 7 0 0 1 7 7Z"/><path d="M8 10h7m-7 4h4"/></svg><span class="stepnum">01</span></div><strong>Susipažįstame ir pasiklausome.</strong> Kalbamės apie tavo patirtį, muzikinius pomėgius, norus, turimus įrankius. Pasiklausome muzikos, kurią mėgsti ir kuri tave įkvepia, o jei turi ką parodyti – ir tavo kūrybos.</li>
-          <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14m5-14v14m5-14v14M9 5v8m5-8v8m5-8v8"/></svg><span class="stepnum">02</span></div><strong>Rankas ant instrumentų.</strong> Pagrojame, išbandome vieną kitą įrenginį ar techniką. Man tai padės suprasti, nuo ko verta pradėti, tau – pažinti mano darbo būdus.</li>
-          <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m13 3 8 8-10 10H3v-8L13 3Zm-6 10 4 4m-8 4 5-5"/></svg><span class="stepnum">03</span></div><strong>Kažką padarome.</strong> Čia pat imamės nedidelės kūrybinės užduoties. Tai gali būti naujas eskizas arba bandymas išjudinti tavo jau pradėtą kūrinį.</li>
-          <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h5a3 3 0 0 0 0-6h-2a3 3 0 0 1 0-6h5"/></svg><span class="stepnum">04</span></div><strong>Susitariame, kur toliau.</strong> Aptariame, kas užkabino, susidėliojame tolesnių susitikimų kryptį ir užduotį iki kito karto.</li>
+          <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14m5-14v14m5-14v14M9 5v8m5-8v8m5-8v8"/></svg><span class="stepnum">02</span></div><strong>Rankos ant instrumentų.</strong> Pagrojame, išbandome vieną kitą įrenginį ar techniką. Man tai padės suprasti, nuo ko verta pradėti, tau – pažinti mano darbo būdus.</li>
+          <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m13 3 8 8-10 10H3v-8L13 3Zm-6 10 4 4m-8 4 5-5"/></svg><span class="stepnum">03</span></div><strong>Kuriame kartu.</strong> Čia pat imamės nedidelės kūrybinės užduoties. Tai gali būti naujas eskizas arba bandymas išjudinti tavo jau pradėtą kūrinį.</li>
+          <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h5a3 3 0 0 0 0-6h-2a3 3 0 0 1 0-6h5"/></svg><span class="stepnum">04</span></div><strong>Susidėliojame mokymosi planą.</strong> Aptariame, kas užkabino, susidėliojame tolesnių susitikimų kryptį ir užduotį iki kito karto.</li>
         </ol>
         <p class="intro" style="margin-top:1.2rem">Vienkartinės konsultacijos atveju didžiąją laiko dalį skirsime tavo atsineštam klausimui.</p>
       </section>
 
       <section id="muzika">
-        <h2><span class="section-num" aria-hidden="true">06</span><span>Kaip aš pats muzikuoju?</span></h2>
+        <h2><span class="section-num" aria-hidden="true">06</span><span>Kaip muzikuoju aš?</span></h2>
         <p class="intro">Mano muzikoje dažnai susitinka gyvi instrumentai, elektronika ir aplinkos įrašai. Mėgstu eksperimentuoti su garsais ir ieškoti netikėtų jų derinių. Keli pavyzdžiai:</p>
         <div class="videos">
           <figure><iframe src="https://www.youtube-nocookie.com/embed/Oo6qtNCFh98" title="Pož(i)eminiai skaitymai XIII" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe><figcaption><strong>Pož(i)eminiai skaitymai XIII</strong> Gyvai atliekamas garso takelis poezijai.</figcaption></figure>
@@ -296,10 +311,10 @@
 
       <section id="kontaktai">
         <h2><span class="section-num" aria-hidden="true">07</span><span>Susitinkam?</span></h2>
-        <p class="intro">Jei tave sudomino paminėtos temos, žanrai, aparatūra ar mano stilius – šie individualūs alternatyvios muzikos užsiėmimai kaip tik tau.</p>
+        <p class="intro">Jei tave sudomino paminėtos temos, žanrai, aparatūra ar mano stilius, labai kviečiu tave susitikti ir kartu pamuzikuoti.</p>
         <!-- Proposed rate; confirm before launch. -->
         <dl class="info"><div><dt>Trukmė</dt><dd>90 min.</dd></div><div><dt>Vieno susitikimo kaina</dt><dd>40 €</dd></div><div><dt>Vieta</dt><dd>Vilnius</dd></div></dl>
-        <p class="intro">Parašyk kelis žodžius apie save ir tai, kas domina. Nebūtina turėti gerai suformuluoto tikslo. Galime jį suformuluoti kartu.</p>
+        <p class="intro">Parašyk kelis žodžius apie save ir tai, kas domina. Nebūtina turėti gerai suformuluoto tikslo, galime jį suformuluoti kartu.</p>
         <div class="actions"><a class="button" href="https://www.instagram.com/dom.neura/" target="_blank" rel="noopener noreferrer">Parašyti per Instagram</a><button class="button secondary email-copy" type="button" id="copy-email" aria-label="Kopijuoti el. pašto adresą dominykas.niaura@gmail.com"><svg class="copy-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="4" width="8" height="4" rx="1"/><path d="M8 6H5v15h14V6h-3"/></svg><span class="email-address" id="email-address">dominykas.niaura@gmail.com</span></button></div>
         <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
       </section>
