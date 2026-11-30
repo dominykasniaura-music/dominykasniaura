@@ -196,6 +196,30 @@
     .contact-form .button{min-height:44px}
     .contact-form button:disabled{opacity:.55;cursor:not-allowed}
     @media(max-width:760px){.hero-content>.hero-tagline{grid-area:tagline;margin:0;font-size:.95rem}.audience-grid{grid-template-columns:1fr;gap:.7rem}.videos.vertical{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}.videos.vertical figure{width:100%;min-width:0}.videos.vertical .video-preview.short{aspect-ratio:9/12}.videos.vertical figcaption{font-size:.82rem;overflow-wrap:anywhere}.video-play{width:2.7rem;height:2.7rem}.contact-form{padding:1rem}.contact-form .button{width:100%}}
+      /* Meeting stages: a single connected timeline with existing icons. */
+    .steps{grid-template-columns:1fr;gap:0;max-width:51rem}
+    .steps li{position:relative;padding:.15rem 0 1.5rem 3.2rem;border-top:0;min-height:3rem}
+    .steps li:not(:last-child)::before{content:"";position:absolute;left:1.04rem;top:2.1rem;bottom:-.05rem;width:1px;background:var(--line)}
+    .steps li:last-child{padding-bottom:.15rem}
+    .steps .step-heading{position:absolute;top:0;left:0;display:grid;place-items:center;width:2.15rem;height:2.15rem;border:1px solid #54645d;border-radius:50%;background:var(--panel);margin:0}
+    .steps .step-heading svg{width:18px;height:18px}
+    .steps strong{margin-bottom:.35rem}
+    .contact-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,2.5rem);align-items:start;margin-top:1.35rem}
+    .contact-grid .contact-form{max-width:none;margin:0}
+    .contact-other{padding:1.1rem 0}
+    .contact-other h3{margin:0 0 .75rem;font-size:1.05rem}
+    .contact-alternatives{display:flex;flex-direction:column;align-items:flex-start;gap:.45rem}
+    .contact-link{display:inline-flex;align-items:center;gap:.5rem;max-width:100%;padding:.4rem 0;color:var(--muted);background:none;border:0;text-decoration:underline;text-underline-offset:.2em;font:inherit;font-size:.95rem;text-align:left;cursor:pointer}
+    .contact-link:hover,.contact-link:focus-visible{color:var(--text)}
+    .contact-link.email-copy{overflow-wrap:anywhere}
+    .faq-list{margin-top:1rem}
+    .faq-list details{border-top:1px solid var(--line);padding:.8rem 0}
+    .faq-list details:last-child{border-bottom:1px solid var(--line)}
+    .faq-list summary{display:flex;align-items:center;gap:.75rem;list-style:none;margin:0;min-height:2rem}
+    .faq-list summary::-webkit-details-marker{display:none}
+    .faq-list details[open] .topic-toggle::after{display:none}
+    .faq-list details p{color:var(--muted);max-width:51rem;margin:.75rem 1.5rem .3rem 0}
+    @media(max-width:760px){.contact-grid{grid-template-columns:1fr;gap:1rem}.contact-other{padding:.35rem 0 0}.contact-link{min-height:44px}.steps li{padding-left:2.9rem}.faq-list summary{min-height:44px}}
   </style>
 </head>
 <body>
@@ -209,11 +233,11 @@
         <div class="hero-content">
           <p class="eyebrow">Individualūs alternatyvios muzikos užsiėmimai</p>
           <h1>Nori išmokti netradicinių gitaros technikų, groti elektroninės muzikos instrumentais ar atrasti naujų kūrybos būdų?</h1>
-          <p class="hero-tagline">Individualūs užsiėmimai tiems, kuriems artima nišinė muzika.</p>
+          <p class="hero-tagline">Tiems, kuriems artima nišinė muzika.</p>
           <div class="hero-bio" id="apie-mane">
             <p>Labas, aš Dominykas ir muzika užsiimu jau 22 metus.</p>
             <p>Per tą laiką grojau orkestre, įvairiose grupėse, solo ir kaip didžėjus. Pasirodžiau įvairiuose festivaliuose („Devilstone“, „Yaga Gathering“, „Loftas Fest“, „Postcosmos“), elektroninės muzikos renginiuose („Minimal Mondays“), poezijos ir kituose kultūriniuose renginiuose.</p>
-            <p>Labiausiai mane domina nišinė muzika ir netradiciniai jos kūrimo būdai. Prodiusuoju kitų atlikėjų kūrybą, kuriu garso takelius reklamoms ir filmams, esu vienas iš nepriklausomo radijo „estakada99“ įkūrėjų.</p>
+            <p>Prodiusuoju kitų atlikėjų kūrybą, kuriu garso takelius reklamoms ir filmams, esu vienas iš nepriklausomo radijo „estakada99“ įkūrėjų.</p>
             <p>Savo patirtimi ir atrastais kūrybos metodais mielai pasidalinčiau su tavimi.</p>
           </div>
           <div class="actions"><a class="button" href="#kontaktai">Susitinkam?</a><a class="button secondary" href="#muzika">Paklausyti mano muzikos</a></div>
@@ -231,6 +255,7 @@
         <a href="#pirmas">Pirmasis susitikimas</a>
         <a href="#muzika">Mano kūryba</a>
         <a href="#kontaktai">Kaina ir kontaktai</a>
+        <a href="#duk">DUK</a>
       </nav>
 
       <section id="kam">
@@ -238,7 +263,7 @@
         <div class="audience-grid">
           <article class="audience-item"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22V12m0 4C5 16 3 12 3 7c5 0 9 2 9 7m0-2c0-5 4-8 9-8 0 5-2 9-9 10"/></svg><div><h3>Norintiems pradėti</h3><p>Domiesi muzika, bet nežinai, nuo ko pradėti ją kurti.</p></div></article>
           <article class="audience-item"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h3l2-7 4 14 4-14 2 7h3"/></svg><div><h3>Jau kuriantiems</h3><p>Groji ar prodiusuoji, bet norėtum praplėsti savo kūrybos galimybes.</p></div></article>
-          <article class="audience-item"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m16 8-2 6-6 2 2-6 6-2Z"/></svg><div><h3>Ieškantiems savo skambesio</h3><p>Turi muzikinį skonį ir idėjų, bet dar nerandi būdų jas įgyvendinti.</p></div></article>
+          <article class="audience-item"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m16 8-2 6-6 2 2-6 6-2Z"/></svg><div><h3>Turintiems konkretų projektą</h3><p>Ruoši albumą, gyvą pasirodymą ar kitą muzikinį projektą ir norėtum pagalbos jį įgyvendinant.</p></div></article>
         </div>
       </section>
 
@@ -246,7 +271,7 @@
         <h2><span class="section-num" aria-hidden="true">02</span><span>Kokį užsiėmimų formatą pasirinkti?</span></h2>
         <div class="paths">
           <article class="path primary">
-            <p class="eyebrow">01 · Pagrindinis formatas</p>
+            <p class="eyebrow">Pagrindinis formatas</p>
             <h3>Individualus mokymosi kursas</h3>
             <p>Po pirmojo susitikimo susidėliosime tau individualų mokymosi planą, atsižvelgdami į tavo muzikinį skonį, patirtį, turimus instrumentus ir tikslus. Mokantis jį galėsime koreguoti.</p>
             <p>Galime gilintis į netradicines grojimo gitara technikas, eksperimentuoti su elektroninės muzikos instrumentais ar ieškoti būdų visa tai sujungti.</p>
@@ -255,7 +280,7 @@
             <a class="button" href="#kontaktai">Domina pamokos</a>
           </article>
           <article class="path">
-            <p class="eyebrow">02 · Alternatyva</p>
+            <p class="eyebrow">Alternatyva</p>
             <h3>Vienkartinė konsultacija</h3>
             <p>Atsinešk rūpimą klausimą, nebaigtą kūrinį, būsimo albumo idėją ar kitą muzikinį arba kūrybinį galvosūkį.</p>
             <p>Skirsime susitikimą konkrečiam reikalui: kartu mąstysim, testuosim ir ieškosim sprendimo.</p>
@@ -349,10 +374,10 @@
       <section id="pirmas">
         <h2><span class="section-num" aria-hidden="true">06</span><span>Kaip atrodo pirmasis susitikimas?</span></h2>
         <ol class="steps">
-          <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 11a7 7 0 0 1-7 7H8l-4 3v-5a7 7 0 0 1-1-5 7 7 0 0 1 7-7h3a7 7 0 0 1 7 7Z"/><path d="M8 10h7m-7 4h4"/></svg><span class="stepnum">01</span></div><strong>Susipažįstame ir pasiklausome.</strong> Kalbamės apie tavo patirtį, muzikinius pomėgius, norus, turimus įrankius. Pasiklausome muzikos, kurią mėgsti ir kuri tave įkvepia, o jei turi ką parodyti – ir tavo kūrybos.</li>
-          <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14m5-14v14m5-14v14M9 5v8m5-8v8m5-8v8"/></svg><span class="stepnum">02</span></div><strong>Rankos ant instrumentų.</strong> Pagrojame, išbandome vieną kitą įrenginį ar techniką. Man tai padės suprasti, nuo ko verta pradėti, tau – pažinti mano darbo būdus.</li>
-          <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m13 3 8 8-10 10H3v-8L13 3Zm-6 10 4 4m-8 4 5-5"/></svg><span class="stepnum">03</span></div><strong>Kuriame kartu.</strong> Čia pat imamės nedidelės kūrybinės užduoties. Tai gali būti naujas eskizas arba bandymas išjudinti tavo jau pradėtą kūrinį.</li>
-          <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h5a3 3 0 0 0 0-6h-2a3 3 0 0 1 0-6h5"/></svg><span class="stepnum">04</span></div><strong>Susidėliojame mokymosi planą.</strong> Aptariame, kas užkabino, numatome tolesnių susitikimų kryptį ir užduotį iki kito karto.</li>
+          <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 11a7 7 0 0 1-7 7H8l-4 3v-5a7 7 0 0 1-1-5 7 7 0 0 1 7-7h3a7 7 0 0 1 7 7Z"/><path d="M8 10h7m-7 4h4"/></svg></div><strong>Susipažįstame ir pasiklausome.</strong> Kalbamės apie tavo patirtį, muzikinius pomėgius, norus, turimus įrankius. Pasiklausome muzikos, kurią mėgsti ir kuri tave įkvepia, o jei turi ką parodyti – ir tavo kūrybos.</li>
+          <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14m5-14v14m5-14v14M9 5v8m5-8v8m5-8v8"/></svg></div><strong>Rankos ant instrumentų.</strong> Pagrojame, išbandome vieną kitą įrenginį ar techniką. Man tai padės suprasti, nuo ko verta pradėti, tau – pažinti mano darbo būdus.</li>
+          <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m13 3 8 8-10 10H3v-8L13 3Zm-6 10 4 4m-8 4 5-5"/></svg></div><strong>Kuriame kartu.</strong> Čia pat imamės nedidelės kūrybinės užduoties. Tai gali būti naujas eskizas arba bandymas išjudinti tavo jau pradėtą kūrinį.</li>
+          <li><div class="step-heading"><svg class="step-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h5a3 3 0 0 0 0-6h-2a3 3 0 0 1 0-6h5"/></svg></div><strong>Susidėliojame mokymosi planą.</strong> Aptariame, kas užkabino, numatome tolesnių susitikimų kryptį ir užduotį iki kito karto.</li>
         </ol>
         <p class="intro" style="margin-top:1.2rem">Vienkartinės konsultacijos atveju didžiąją laiko dalį skirsime tavo atsineštam klausimui.</p>
       </section>
@@ -367,8 +392,8 @@
         <div class="videos vertical">
           <figure><a class="video-preview short" href="https://www.youtube.com/watch?v=B465WBVGGg0" data-video="B465WBVGGg0" data-title="Groju gyvai Klaipėdoje" data-vertical="true" aria-label="Peržiūrėti: Groju gyvai Klaipėdoje" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/B465WBVGGg0/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="video-play" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></a><figcaption><strong>Groju gyvai Klaipėdoje</strong> Gitaros live looping.</figcaption></figure>
           <figure><a class="video-preview short" href="https://www.youtube.com/watch?v=d-TLgIFx1Ko" data-video="d-TLgIFx1Ko" data-title="Dainuoju į stiklainį" data-vertical="true" aria-label="Peržiūrėti: Dainuoju į stiklainį" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/d-TLgIFx1Ko/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="video-play" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></a><figcaption><strong>Dainuoju į stiklainį</strong> Balso įrašymas kontaktiniu mikrofonu.</figcaption></figure>
-          <figure><a class="video-preview short" href="https://www.youtube.com/watch?v=a9RrTkb_xeU" data-video="a9RrTkb_xeU" data-title="Vaikystės kasečių eksperimentas" data-vertical="true" aria-label="Peržiūrėti: Vaikystės kasečių eksperimentas" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/a9RrTkb_xeU/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="video-play" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></a><figcaption><strong>Vaikystės kasečių eksperimentas</strong> Senų kasetinių įrašų perdirbimas į triukšmą.</figcaption></figure>
-          <figure><a class="video-preview short" href="https://www.youtube.com/watch?v=5vgDY5QyUxk" data-video="5vgDY5QyUxk" data-title="Kontaktinis mikrofonas + MPC Live II" data-vertical="true" aria-label="Peržiūrėti: Kontaktinis mikrofonas + MPC Live II" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/5vgDY5QyUxk/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="video-play" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></a><figcaption><strong>Kontaktinis mikrofonas + MPC Live II</strong> Improvizacija sempluojant garsus kontaktiniu mikrofonu.</figcaption></figure>
+          <figure><a class="video-preview short" href="https://www.youtube.com/watch?v=a9RrTkb_xeU" data-video="a9RrTkb_xeU" data-title="Vaikystės kasečių eksperimentas" data-vertical="true" aria-label="Peržiūrėti: Vaikystės kasečių eksperimentas" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/a9RrTkb_xeU/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="video-play" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></a><figcaption><strong>Vaikystės kasečių eksperimentas</strong> Senų įrašų perdirbimas į triukšmą.</figcaption></figure>
+          <figure><a class="video-preview short" href="https://www.youtube.com/watch?v=5vgDY5QyUxk" data-video="5vgDY5QyUxk" data-title="Kontaktinis mikrofonas + MPC Live II" data-vertical="true" aria-label="Peržiūrėti: Kontaktinis mikrofonas + MPC Live II" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/5vgDY5QyUxk/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="video-play" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></a><figcaption><strong>Kontaktinis mikrofonas + MPC Live II</strong> Improvizacija įrašinėjant keistus garsus.</figcaption></figure>
         </div>
         <p class="intro" style="margin-top:1.5rem">Daugiau tokių bandymų rasi mano <a href="https://www.instagram.com/dom.neura/" target="_blank" rel="noopener noreferrer">Instagram</a> ir <a href="https://www.youtube.com/@niaurus" target="_blank" rel="noopener noreferrer">YouTube</a>, o daugiau mano išleistos muzikos – <a href="/dominykas-niaura">pagrindiniame kūrybos puslapyje</a>.</p>
       </section>
@@ -379,9 +404,8 @@
         <!-- Proposed rate; confirm before launch. -->
         <dl class="info"><div><dt>Trukmė</dt><dd>90 min.</dd></div><div><dt>Vieno susitikimo kaina</dt><dd>40 €</dd></div><div><dt>Vieta</dt><dd>Vilnius</dd></div></dl>
         <p class="intro">Parašyk kelis žodžius apie save ir tai, kas domina. Nebūtina turėti gerai suformuluoto tikslo, galime jį suformuluoti kartu.</p>
-        <div class="actions"><a class="button" href="https://www.instagram.com/dom.neura/" target="_blank" rel="noopener noreferrer">Parašyti per Instagram</a><button class="button secondary email-copy" type="button" id="copy-email" aria-label="Kopijuoti el. pašto adresą dominykas.niaura@gmail.com"><svg class="copy-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="4" width="8" height="4" rx="1"/><path d="M8 6H5v15h14V6h-3"/></svg><span class="email-address" id="email-address">dominykas.niaura@gmail.com</span></button></div>
-        <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
-        <form class="contact-form" id="lesson-contact" name="music-sessions-contact" method="POST" action="/uzsiemimai/" data-netlify="true" netlify-honeypot="bot-field">
+        <div class="contact-grid">
+          <form class="contact-form" id="lesson-contact" name="music-sessions-contact" method="POST" action="/uzsiemimai/" data-netlify="true" netlify-honeypot="bot-field">
           <input type="hidden" name="form-name" value="music-sessions-contact">
           <p hidden><label>Palik tuščią <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
           <div class="form-field"><label for="contact-email">Tavo el. paštas</label><input id="contact-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254" placeholder="vardas@pastas.lt"></div>
@@ -390,6 +414,23 @@
           <button type="submit" class="button">Siųsti žinutę</button>
           <p class="form-status" role="status" aria-live="polite"></p>
         </form>
+          <aside class="contact-other" aria-label="Kiti susisiekimo būdai">
+            <h3>Arba susisiek tiesiogiai</h3>
+            <div class="contact-alternatives"><a class="contact-link" href="https://www.instagram.com/dom.neura/" target="_blank" rel="noopener noreferrer">Instagram · @dom.neura</a><button class="contact-link email-copy" type="button" id="copy-email" aria-label="Kopijuoti el. pašto adresą dominykas.niaura@gmail.com"><svg class="copy-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="4" width="8" height="4" rx="1"/><path d="M8 6H5v15h14V6h-3"/></svg><span class="email-address" id="email-address">dominykas.niaura@gmail.com</span></button></div>
+        <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+          </aside>
+        </div>
+      </section>
+      <section id="duk">
+        <h2><span class="section-num" aria-hidden="true">09</span><span>Dažniausiai užduodami klausimai</span></h2>
+        <div class="faq-list">
+          <details><summary><span>Ar galiu ateiti, jei niekada anksčiau nekūriau muzikos?</span><span class="topic-toggle" aria-hidden="true"></span></summary><p>Žinoma. Pradėsim nuo pradžių ir susidėliosim žingsnius taip, kad galėtum kryptingai artėti prie savo mėgstamos muzikos skambesio. Užuot pirmiausia mokęsi visų pagrindų ir teorijos, judėsim greičiau prie to, kas tau įdomu. Manau, kad jausdamas pasitenkinimą šia veikla iš jos daugiau ir pasiimsi.</p></details>
+          <details><summary><span>Ar turiu turėti savo instrumentą ar aparatūrą?</span><span class="topic-toggle" aria-hidden="true"></span></summary><p>Nebūtinai. Nors norint tobulėti anksčiau ar vėliau reiktų įsigyti savo muzikinį įrankį (tai gali būti tiesiog kompiuteris su muzikos kūrimo programa), pradėti galime naudodamiesi mano įrankiais.</p></details>
+          <details><summary><span>Ar galiu atsinešti savo instrumentus ir aparatūrą?</span><span class="topic-toggle" aria-hidden="true"></span></summary><p>Taip, jei turi savo prietaisų, kuriuos nori įdarbinti, atsinešk juos su savimi ir ieškosime būdų, kaip geriausiai juos panaudoti.</p></details>
+          <details><summary><span>Kurioje Vilniaus dalyje vyksta užsiėmimai?</span><span class="topic-toggle" aria-hidden="true"></span></summary><p>Kol kas susitinkam Vilkpėdėje!</p></details>
+          <details><summary><span>Kaip dažnai reikėtų susitikti?</span><span class="topic-toggle" aria-hidden="true"></span></summary><p>Tai priklauso nuo išsikeltų tikslų ir to, kaip greitai nori pasiekti rezultatų. Dažniausiai vis tiek reikia skirti laiko savarankiškam darbui, kad galėtum tobulėti.</p></details>
+          <details><summary><span>Ar užsiėmimai gali vykti nuotoliniu būdu?</span><span class="topic-toggle" aria-hidden="true"></span></summary><p>Tikiu, kad gyvai dirbti efektyviau, bet jei neturi galimybės susitikti gyvai, galim susitarti dėl nuotolinių susitikimų ir aptarti, kaip tai veiktų.</p></details>
+        </div>
       </section>
     </main>
     <footer class="photo-footer"><img class="footer-photo" src="./footer.jpg" alt="Jauki muzikos klausymosi erdvė su gitaromis, patefonu ir kolonėlėmis" loading="lazy" decoding="async"><a href="/">dominykasniaura.lt</a></footer>
@@ -430,17 +471,13 @@
     const contactForm = document.getElementById('lesson-contact');
     const formStatus = contactForm.querySelector('.form-status');
     const sendButton = contactForm.querySelector('button[type="submit"]');
-    // Netlify removes data-netlify when form detection processes the deployed page.
-    if (contactForm.hasAttribute('data-netlify')) {
-      sendButton.disabled = true;
-      formStatus.textContent = 'Kontaktų forma dar neaktyvi. Kol kas gali parašyti per Instagram arba el. paštu.';
-    }
     contactForm.addEventListener('submit', async event => {
       event.preventDefault();
       if (sendButton.disabled) return;
       sendButton.disabled = true;
       formStatus.textContent = 'Siunčiama…';
       try {
+        if (contactForm.hasAttribute('data-netlify')) throw new Error('Form not processed');
         const response = await fetch(contactForm.action, {
           method: 'POST',
           headers: {'Content-Type': 'application/x-www-form-urlencoded'},
