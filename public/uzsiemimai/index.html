@@ -143,6 +143,28 @@
     .hero-content .facts{gap:.25rem .85rem;font-size:.8rem;margin-top:.85rem}
     @media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"content" "photo";gap:1.2rem;padding:1.3rem 0 1.4rem}.hero-content h1{font-size:clamp(1.35rem,4.5vw,1.8rem)}.hero-content .hero-bio{font-size:.96rem}.hero-image .hero-photo{position:static;height:auto;max-height:410px}.hero-image{min-height:0}}
     @media(max-width:540px){.hero-image .hero-photo{max-height:260px}.hero-content .actions .button{font-size:.84rem}}
+      /* Mobile-only hero: lead with the offer, photo and calls to action. */
+    @media(max-width:760px){
+      .hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"eyebrow" "headline" "photo" "actions" "facts" "bio";gap:.75rem;padding:1.15rem 0 1.5rem}
+      .hero-content{display:contents}
+      .hero-content>.eyebrow{grid-area:eyebrow;margin:0;font-size:.7rem;letter-spacing:.09em}
+      .hero-content>h1{grid-area:headline;margin:0;font-size:clamp(1.25rem,4.4vw,1.65rem);line-height:1.3;text-wrap:pretty}
+      .hero-image{grid-area:photo;aspect-ratio:16/9;max-height:290px;min-height:0}
+      .hero-image .hero-photo{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;object-position:center 45%;margin:0}
+      .hero-content>.actions{grid-area:actions;margin:0;gap:.5rem;justify-content:flex-start;align-items:stretch}
+      .hero-content>.actions .button{min-height:44px;font-size:.86rem;padding:.55rem .85rem;flex:1 1 auto;text-align:center;line-height:1.25}
+      .hero-content>.facts{grid-area:facts;margin:0;gap:.2rem .9rem;font-size:.85rem;line-height:1.55}
+      .hero-content>.facts>span:last-child{flex-basis:100%}
+      .hero-language-translation{display:none}
+      .hero-content>.hero-bio{grid-area:bio;margin:.45rem 0 0;padding-top:1rem;border-top:1px solid var(--line);font-size:1rem;line-height:1.6}
+      .hero-content>.hero-bio p+p{margin-top:.65rem}
+      .page-nav{gap:.15rem .85rem;padding:.3rem 0;justify-content:flex-start}
+      .page-nav a{display:inline-flex;align-items:center;min-height:44px;padding:.35rem .15rem;font-size:.85rem;white-space:normal}
+    }
+    @media(max-width:360px){
+      .hero-content>.actions .button{flex-basis:100%}
+      .hero-content>h1{font-size:1.25rem}
+    }
   </style>
 </head>
 <body>
@@ -163,7 +185,7 @@
             <p>Kviečiu į individualius muzikos užsiėmimus, kur sukaupta patirtimi ir atrastais kūrybos metodais mielai pasidalinčiau su tavimi.</p>
           </div>
           <div class="actions"><a class="button" href="#keliai">Kaip tai vyktų?</a><a class="button secondary" href="#muzika">Paklausyti mano muzikos</a></div>
-          <div class="facts"><span>Vilniuje, gyvai</span><span>90 min.</span><span>Individualiai</span><span>Lietuvių arba anglų kalba / <span lang="en">Lithuanian or English</span></span></div>
+          <div class="facts"><span>Vilniuje, gyvai</span><span>90 min.</span><span>Individualiai</span><span>Lietuvių arba anglų kalba<span class="hero-language-translation"> / <span lang="en">Lithuanian or English</span></span></span></div>
         </div>
         <div class="hero-image"><img class="hero-photo" src="./uzsiemimai.jpg" alt="Dominykas Niaura su elektrine gitara gyvo pasirodymo metu" width="1280" height="853" fetchpriority="high" onerror="this.hidden=true;this.style.display='none'"></div>
       </section>
