@@ -149,8 +149,8 @@
       .hero-content{display:contents}
       .hero-content>.eyebrow{grid-area:eyebrow;margin:0;font-size:.7rem;letter-spacing:.09em}
       .hero-content>h1{grid-area:headline;margin:0;font-size:clamp(1.25rem,4.4vw,1.65rem);line-height:1.3;text-wrap:pretty}
-      .hero-image{grid-area:photo;aspect-ratio:16/9;max-height:290px;min-height:0}
-      .hero-image .hero-photo{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;object-position:center 45%;margin:0}
+      .hero-image{grid-area:photo;display:block;width:100%;height:auto;aspect-ratio:auto;max-height:none;min-height:0;align-self:start}
+      .hero-image .hero-photo{display:block;position:static;width:100%;height:clamp(140px,calc(56.25vw - 1.125rem),290px);max-height:none;object-fit:cover;object-position:center 45%;margin:0}
       .hero-content>.actions{grid-area:actions;margin:0;gap:.5rem;justify-content:flex-start;align-items:stretch}
       .hero-content>.actions .button{min-height:44px;font-size:.86rem;padding:.55rem .85rem;flex:1 1 auto;text-align:center;line-height:1.25}
       .hero-content>.facts{grid-area:facts;margin:0;gap:.2rem .9rem;font-size:.85rem;line-height:1.55}
