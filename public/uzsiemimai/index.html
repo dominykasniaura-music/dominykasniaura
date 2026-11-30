@@ -128,6 +128,14 @@
     .footer-photo{display:block;width:100%;height:auto;max-height:410px;object-fit:cover;object-position:center 45%;border-radius:.9rem}
     .photo-footer>a{align-self:center}
     @media(max-width:540px){.footer-photo{max-height:none}}
+      .page-nav{display:block;margin:1.8rem 0 0;padding:1.15rem 1.3rem 1.3rem;background:var(--panel);border:1px solid var(--line);border-radius:.9rem}
+    .page-nav-title{font-size:.78rem;font-weight:600;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;margin-bottom:.65rem}
+    .page-nav-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.25rem 1.4rem}
+    .page-nav-links a{display:flex;align-items:center;gap:.65rem;white-space:normal;font-size:.94rem;color:var(--text);padding:.5rem .15rem;border-bottom:1px solid var(--line)}
+    .page-nav-links a:hover{color:var(--accent);text-decoration:none}
+    .nav-num{font-size:.72rem;color:var(--accent);font-variant-numeric:tabular-nums;flex:none}
+    .nav-arrow{margin-left:auto;color:var(--muted);font-size:.8rem;flex:none}
+    @media(max-width:540px){.page-nav{margin-top:1.25rem;padding:1rem}.page-nav-links{grid-template-columns:1fr}.page-nav-links a{font-size:.9rem}}
   </style>
 </head>
 <body>
@@ -136,15 +144,6 @@
       <a class="brand" href="/">dominykas niaura</a>
       <div class="header-actions"><a class="small" href="#kontaktai">Susisiekime</a><nav class="languages" aria-label="Puslapio kalba"><span class="lang" aria-current="page"><span aria-hidden="true">🇱🇹</span> LT</span><span class="lang" lang="en" aria-disabled="true" title="English version coming later"><span aria-hidden="true">🇬🇧</span> EN</span></nav></div>
     </header>
-    <nav class="page-nav" aria-label="Puslapio skiltys">
-      <a href="#keliai">Užsiėmimų formatai</a>
-      <a href="#temos">Temos</a>
-      <a href="#zanrai">Žanrai</a>
-      <a href="#aparatura">Aparatūra</a>
-      <a href="#pirmas">Pirmasis susitikimas</a>
-      <a href="#muzika">Mano kūryba</a>
-      <a href="#kontaktai">Kaina ir kontaktai</a>
-    </nav>
     <main>
       <section class="hero">
         <img class="hero-photo" src="./uzsiemimai.jpg" alt="Dominykas Niaura su elektrine gitara gyvo pasirodymo metu" width="1280" height="853" fetchpriority="high" onerror="this.hidden=true;this.style.display='none'">
@@ -160,6 +159,19 @@
         <div class="actions"><a class="button" href="#keliai">Kaip tai vyktų?</a><a class="button secondary" href="#muzika">Paklausyti mano muzikos</a></div>
         <div class="facts"><span>Vilniuje, gyvai</span><span>90 min.</span><span>Individualiai</span><span>Lietuvių arba anglų kalba / <span lang="en">Lithuanian or English</span></span></div>
       </section>
+
+      <nav class="page-nav" aria-label="Puslapio skiltys">
+        <p class="page-nav-title">Trumpai apie užsiėmimus</p>
+        <div class="page-nav-links">
+          <a href="#keliai"><span class="nav-num" aria-hidden="true">01</span><span>Užsiėmimų formatai</span><span class="nav-arrow" aria-hidden="true">↗</span></a>
+          <a href="#temos"><span class="nav-num" aria-hidden="true">02</span><span>Temos</span><span class="nav-arrow" aria-hidden="true">↗</span></a>
+          <a href="#zanrai"><span class="nav-num" aria-hidden="true">03</span><span>Žanrai</span><span class="nav-arrow" aria-hidden="true">↗</span></a>
+          <a href="#aparatura"><span class="nav-num" aria-hidden="true">04</span><span>Aparatūra</span><span class="nav-arrow" aria-hidden="true">↗</span></a>
+          <a href="#pirmas"><span class="nav-num" aria-hidden="true">05</span><span>Pirmasis susitikimas</span><span class="nav-arrow" aria-hidden="true">↗</span></a>
+          <a href="#muzika"><span class="nav-num" aria-hidden="true">06</span><span>Mano kūryba</span><span class="nav-arrow" aria-hidden="true">↗</span></a>
+          <a href="#kontaktai"><span class="nav-num" aria-hidden="true">07</span><span>Kaina ir kontaktai</span><span class="nav-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </nav>
 
       <section id="keliai">
         <h2><span class="section-num" aria-hidden="true">01</span><span>Pilną programą ar vienam kartui?</span></h2>
