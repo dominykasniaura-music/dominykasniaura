@@ -5,6 +5,9 @@
 [build.environment]
   NODE_VERSION = "20"
 
+[context.production]
+  command = "npm run build && node scripts/publish-music-sessions.mjs"
+
 [[redirects]]
   from = "/*"
   to = "/index.html"
