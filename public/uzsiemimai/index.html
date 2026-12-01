@@ -6,6 +6,8 @@
   <!-- Preview branch: keep noindex until the approved landing page launches. -->
   <meta name="robots" content="noindex, nofollow">
   <link rel="canonical" href="https://dominykasniaura.lt/uzsiemimai/">
+  <link rel="alternate" hreflang="lt" href="https://dominykasniaura.lt/uzsiemimai/">
+  <link rel="alternate" hreflang="en" href="https://dominykasniaura.lt/en/music-lessons/">
   <title>Individualios muzikos kūrybos pamokos Vilniuje | Dominykas Niaura</title>
   <meta name="description" content="Individualūs nišinės muzikos užsiėmimai Vilniuje. Gitara, elektroninės muzikos kūryba, sampleriai, efektai ir kūrybinės konsultacijos. 90 min. – 40 €.">
   <meta property="og:type" content="website">
@@ -233,13 +235,15 @@
     .session-room[hidden]{display:none}
     .session-room-photo{display:block;width:100%;height:auto;max-height:460px;object-fit:cover;object-position:center 65%;border-radius:.9rem}
     @media(max-width:760px){.session-layout.has-room{grid-template-columns:1fr;gap:1rem}.session-room{margin-top:0}.session-room-photo{max-height:320px}}
+    .facts .language-link{color:inherit;text-decoration:underline;text-underline-offset:.15em}.facts .language-link:hover,.facts .language-link:focus-visible{color:var(--text)}
+    .languages a.lang{text-decoration:none}.languages a.lang:hover,.languages a.lang:focus-visible{border-color:var(--line);color:var(--text)}
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
       <a class="brand" href="/">dominykas niaura</a>
-      <div class="header-actions"><a class="small" href="#kontaktai">Susitinkam?</a><nav class="languages" aria-label="Puslapio kalba"><span class="lang" aria-current="page"><span aria-hidden="true">🇱🇹</span> LT</span><span class="lang" lang="en" aria-disabled="true" title="English version coming later"><span aria-hidden="true">🇬🇧</span> EN</span></nav></div>
+      <div class="header-actions"><a class="small" href="#kontaktai">Susitinkam?</a><nav class="languages" aria-label="Puslapio kalba"><span class="lang" aria-current="page"><span aria-hidden="true">🇱🇹</span> LT</span><a class="lang" href="/en/music-lessons/" lang="en" hreflang="en" aria-label="English"><span aria-hidden="true">🇬🇧</span> EN</a></nav></div>
     </header>
     <main>
       <section class="hero">
@@ -253,7 +257,7 @@
             <p>Savo patirtimi ir atrastais kūrybos metodais mielai pasidalinčiau su tavimi.</p>
           </div>
           <div class="actions"><a class="button" href="#kontaktai">Susitinkam?</a><a class="button secondary" href="#muzika">Paklausyti mano muzikos</a></div>
-          <div class="facts"><span>Vilniuje, gyvai</span><span>90 min.</span><span>40 €</span><span>Individualiai</span><span>Lietuvių arba anglų kalba<span class="hero-language-translation"> / <span lang="en">Lithuanian or English</span></span></span></div>
+          <div class="facts"><span>Vilniuje, gyvai</span><span>90 min.</span><span>40 €</span><span>Individualiai</span><span>Lietuvių arba <a class="language-link" href="/en/music-lessons/" hreflang="en">anglų</a> kalba<span class="hero-language-translation"> / <span lang="en">Lithuanian or <a class="language-link" href="/en/music-lessons/" hreflang="en">English</a></span></span></span></div>
         </div>
         <div class="hero-image"><img class="hero-photo" src="./uzsiemimai.jpg" alt="Dominykas Niaura su elektrine gitara gyvo pasirodymo metu" width="1280" height="853" fetchpriority="high" onerror="this.hidden=true;this.style.display='none'"></div>
       </section>
