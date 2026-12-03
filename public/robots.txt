@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://dominykasniaura.lt/sitemap.xml
 Sitemap: https://dominykasniaura.lt/music-sessions-sitemap.xml

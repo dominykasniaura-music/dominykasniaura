@@ -1127,11 +1127,81 @@ function ProjectPage({ project }) {
   )
 }
 
+const siteOrigin = 'https://dominykasniaura.lt'
+const homeMetadata = {
+  title: 'Dominykas Niaura audio work portfolio',
+  description: 'Portfolio website for Dominykas Niaura: projects, releases, radio work, media content, links, and more.',
+}
+const routeMetadata = {
+  '/': homeMetadata,
+  '/dominykas-niaura': {
+    title: 'dominykas niaura | Music, releases and live performances',
+    description: 'Explore the electronic music of dominykas niaura, blending ambient, field recordings, trip-hop, dub, and experimental sound design.',
+  },
+  '/contact': {
+    title: 'Contact | Dominykas Niaura',
+    description: 'Contact Dominykas Niaura, a Vilnius-based composer, producer, sound artist, and performer, for bookings, collaborations, and commissions.',
+  },
+  '/suicideoscope': {
+    title: 'Suicideoscope | Dominykas Niaura',
+    description: 'Explore Suicideoscope, a solo music project spanning experimental electronic music, cloud rap, and lo-fi sounds.',
+  },
+  '/nneura': {
+    title: 'Nneura | Dominykas Niaura',
+    description: 'Nneura is the DJ and producer moniker of Dominykas Niaura for outsider dance music, deep house, dub techno, and leftfield house.',
+  },
+  '/transactions': {
+    title: 'Transactions | Dominykas Niaura',
+    description: 'Discover Transactions, a four-piece band exploring indie rock, post-punk, and noise rock.',
+  },
+  '/estakada99': {
+    title: 'estakada99 | Dominykas Niaura',
+    description: 'Explore Dominykas Niaura’s work with estakada99, an independent online community radio station based in Vilnius.',
+  },
+  '/miscellaneous': {
+    title: 'Commissions and collaborations | Dominykas Niaura',
+    description: 'Original soundtracks, production and mixing, collaborations, live interdisciplinary work, and other musical projects by Dominykas Niaura.',
+  },
+}
+
+function updateRouteMetadata(pathname) {
+  const path = pathname.replace(/\/+$/, '') || '/'
+  const page = Object.prototype.hasOwnProperty.call(routeMetadata, path)
+    ? routeMetadata[path] : null
+  const { title, description } = page || homeMetadata
+  document.title = title
+
+  for (const [attribute, name, value] of [
+    ['name', 'description', description],
+    ['property', 'og:title', title],
+    ['property', 'og:description', description],
+    ['property', 'og:url', siteOrigin + (page ? path : '/')],
+    ['name', 'twitter:title', title],
+    ['name', 'twitter:description', description],
+  ]) {
+    const tag = document.querySelector(`meta[${attribute}="${name}"]`)
+    if (tag) tag.setAttribute('content', value)
+  }
+
+  let canonical = document.querySelector('link[rel="canonical"]')
+  if (!page) {
+    canonical?.remove()
+    return
+  }
+  if (!canonical) {
+    canonical = document.createElement('link')
+    canonical.setAttribute('rel', 'canonical')
+    document.head.appendChild(canonical)
+  }
+  canonical.setAttribute('href', siteOrigin + path)
+}
+
 function RouterView() {
   const location = useLocation()
 
   useEffect(() => {
     window.scrollTo(0, 0)
+    updateRouteMetadata(location.pathname)
   }, [location.pathname])
 
   return (
@@ -1156,11 +1226,6 @@ function RouterView() {
 }
 
 export default function App() {
-  useEffect(() => {
-    document.title =
-      'Dominykas Niaura audio work portfolio'
-  }, [])
-
   return (
     <div className="site-shell">
       <div className="site-inner">
@@ -1189,6 +1254,7 @@ export default function App() {
                 </Link>
               ))}
 
+            <a href="/en/music-lessons/">Music lessons</a>
             <Link to="/contact">Contact</Link>
           </nav>
         </header>
