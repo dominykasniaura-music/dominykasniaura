@@ -1,200 +1,208 @@
 import { useEffect, useState } from 'react'
 import './Miscellaneous.css'
 
-const categories = [
+const filters = [
   {
-    id: 'commissions',
-    title: 'Commissions and soundtracks',
-    description: 'Original music for campaigns, promotional films, and literature.',
+    "id": "all",
+    "label": "All"
   },
   {
-    id: 'production',
-    title: 'Production and collaborations',
-    description: 'Production, mixing, and mastering for other artists and projects.',
+    "id": "soundtracks",
+    "label": "Soundtracks"
   },
   {
-    id: 'live',
-    title: 'Live and interdisciplinary work',
-    description: 'Sound and performance in conversation with other art forms.',
+    "id": "production",
+    "label": "Production"
   },
   {
-    id: 'contributions',
-    title: 'Guest contributions and early work',
-    description: 'Instrumental and vocal contributions to other releases.',
+    "id": "remixes",
+    "label": "Remixes"
   },
+  {
+    "id": "radio",
+    "label": "Radio"
+  },
+  {
+    "id": "bandwork",
+    "label": "Band work"
+  },
+  {
+    "id": "live",
+    "label": "Live"
+  }
 ]
 
 const works = [
   {
-    title: 'Tėvynės DNR',
-    client: 'Partizanų Lietuva',
-    date: '2025-11-10',
-    category: 'commissions',
-    role: 'Original music',
-    description: 'Soundtrack for a competition promotional video.',
-    url: 'https://www.facebook.com/share/v/19bpqcfY7M/',
-    source: 'Facebook',
+    "year": "2026",
+    "format": "Production · song",
+    "title": "pjesė – kūnai",
+    "credit": "Recording, production, mixing, and mastering",
+    "category": "production",
+    "href": "https://www.youtube.com/watch?v=WWmX9Bsy0fo",
+    "cta": "Listen on YouTube",
+    "image": "/misc-images/work-01.webp"
   },
   {
-    title: 'Samaningi kilometrai',
-    client: 'National defence initiative',
-    date: '2025-04-22',
-    category: 'commissions',
-    role: 'Original music',
-    description: 'Soundtrack for a promotional video.',
-    url: 'https://www.youtube.com/watch?v=43Rxxy1sya8',
-    youtubeId: '43Rxxy1sya8',
-    source: 'YouTube',
+    "year": "2026",
+    "format": "Radio",
+    "title": "Neurastic Soundscapes or How to Make Ambient",
+    "credit": "Hardware jam show on estakada99 · 15 episodes",
+    "category": "radio",
+    "href": "https://soundcloud.com/estakada99/sets/neurastic-soundscapes-or-how",
+    "cta": "Listen on SoundCloud",
+    "image": "/misc-images/work-02.webp"
   },
   {
-    title: 'Saulės gojus',
-    client: 'Saulės gojus gymnasium',
-    date: '2024-10-01',
-    category: 'commissions',
-    role: 'Original music',
-    description: 'Soundtrack for a promotional film.',
-    url: 'https://www.facebook.com/watch/?v=2503385686531043',
-    source: 'Facebook',
+    "year": "2025–2026",
+    "format": "Radio",
+    "title": "MISADVENTURES",
+    "credit": "Talk show on estakada99 · 7 episodes",
+    "category": "radio",
+    "href": "https://soundcloud.com/estakada99/sets/misadventures",
+    "cta": "Listen on SoundCloud",
+    "image": "/misc-images/work-03.webp"
   },
   {
-    title: 'Šokis įsuka šviesą',
-    client: 'Ramūnas Liutkevičius',
-    date: '2022-05-31',
-    category: 'commissions',
-    role: 'Original music',
-    description: 'Musical soundtrack accompanying a poetry book.',
-    url: 'https://www.youtube.com/watch?v=mnunMsMraj8',
-    youtubeId: 'mnunMsMraj8',
-    source: 'YouTube',
+    "year": "2025",
+    "format": "Soundtrack",
+    "title": "„Tėvynės DNR“",
+    "credit": "Original music for a promotional video",
+    "category": "soundtracks",
+    "href": "https://www.facebook.com/share/v/19bpqcfY7M/",
+    "cta": "Watch on Facebook",
+    "image": "/misc-images/work-04.webp"
   },
   {
-    title: '#NežinaiNeskauda',
-    client: 'Tušti narvai',
-    date: '2021-03-10',
-    category: 'commissions',
-    role: 'Original music',
-    description: 'Soundtrack for an awareness campaign.',
-    url: 'https://www.youtube.com/watch?v=29_2LVdwEK0',
-    youtubeId: '29_2LVdwEK0',
-    source: 'YouTube',
+    "year": "2025",
+    "format": "Live",
+    "title": "Pož(i)eminiai skaitymai XIII: Tas kitas Šopenas",
+    "credit": "Live soundtrack for 11 poetry readings",
+    "category": "live",
+    "href": "https://www.youtube.com/watch?v=Oo6qtNCFh98",
+    "cta": "Watch on YouTube",
+    "image": "/misc-images/work-05.webp"
   },
   {
-    title: 'kūnai',
-    client: 'pjesė',
-    date: '2026-07-31',
-    category: 'production',
-    role: 'Production, mixing and mastering',
-    url: 'https://www.youtube.com/watch?v=WWmX9Bsy0fo',
-    youtubeId: 'WWmX9Bsy0fo',
-    source: 'YouTube',
+    "year": "2025",
+    "format": "Soundtrack",
+    "title": "„Samaningi kilometrai“",
+    "credit": "Original music for a promotional video",
+    "category": "soundtracks",
+    "href": "https://www.youtube.com/watch?v=43Rxxy1sya8",
+    "cta": "Watch on YouTube",
+    "image": "/misc-images/work-06.webp"
   },
   {
-    title: 'daugiau negu gana',
-    client: 'dadcap',
-    date: '2023-02-15',
-    category: 'production',
-    role: 'Additional production',
-    url: 'https://www.youtube.com/watch?v=dCrvAZjDI8E',
-    youtubeId: 'dCrvAZjDI8E',
-    source: 'YouTube',
+    "year": "2024",
+    "format": "Soundtrack",
+    "title": "Privatus daželis ir mokykla „Saulės gojus“",
+    "credit": "Soundtrack for a promotional video",
+    "category": "soundtracks",
+    "href": "https://www.facebook.com/watch/?v=2503385686531043",
+    "cta": "Watch on Facebook",
+    "image": "/misc-images/work-07.webp"
   },
   {
-    title: 'Echogramos',
-    client: 'Contemporary Lithuanian poetry audio platform',
-    date: '2020-12-28',
-    category: 'production',
-    role: 'Mixing',
-    description: 'Mixing for recordings of contemporary Lithuanian poetry.',
-    url: 'https://www.slinktys.lt/echogramos.htm',
-    source: 'Visit project',
+    "year": "2023",
+    "format": "Production · song",
+    "title": "dadcap – daugiau negu gana",
+    "credit": "Additional production",
+    "category": "production",
+    "href": "https://www.youtube.com/watch?v=dCrvAZjDI8E",
+    "cta": "Listen on YouTube",
+    "image": "/misc-images/work-08.webp"
   },
   {
-    title: 'Pož(i)eminiai skaitymai XIII: Tas kitas Šopenas',
-    date: '2025-05-08',
-    category: 'live',
-    role: 'Live soundtrack performance',
-    description: 'Live musical accompaniment for 11 poetry readings.',
-    url: 'https://www.youtube.com/watch?v=Oo6qtNCFh98',
-    youtubeId: 'Oo6qtNCFh98',
-    source: 'YouTube',
+    "year": "2022",
+    "format": "Remix",
+    "title": "Sraigės Efektas – OCD",
+    "credit": "Remix as Suicideoscope",
+    "category": "remixes",
+    "href": "https://www.youtube.com/watch?v=7EVdUNWLpwc",
+    "cta": "Listen on YouTube",
+    "image": "/misc-images/work-09.webp"
   },
   {
-    title: 'perfectly fine',
-    client: 'dadcap',
-    date: '2019-02-11',
-    category: 'contributions',
-    role: 'Bass guitar and backing vocals',
-    url: 'https://www.youtube.com/watch?v=8EIrZ3b13GQ',
-    youtubeId: '8EIrZ3b13GQ',
-    source: 'YouTube',
+    "year": "2022",
+    "format": "Soundtrack",
+    "title": "Ramūnas Liutkevičius – Šokis įsuka šviesą",
+    "credit": "Original soundtrack for a poetry book",
+    "category": "soundtracks",
+    "href": "https://www.youtube.com/watch?v=mnunMsMraj8",
+    "cta": "Listen on YouTube",
+    "image": "/misc-images/work-10.webp"
   },
   {
-    title: 'Vienas rimtas',
-    client: 'Arklio galia',
-    date: '2008',
-    category: 'contributions',
-    role: 'Drums',
-    description: 'Album performance.',
-    url: 'https://www.pakartot.lt/album/vienas-rimtas',
-    source: 'Listen on Pakartot',
+    "year": "2021",
+    "format": "Soundtrack",
+    "title": "Tušti narvai project „#NežinaiNeskauda“",
+    "credit": "Original music for an animal rights awareness campaign",
+    "category": "soundtracks",
+    "href": "https://www.youtube.com/watch?v=29_2LVdwEK0",
+    "cta": "Watch on YouTube",
+    "image": "/misc-images/work-11.webp"
   },
+  {
+    "year": "2020",
+    "format": "Production",
+    "title": "Slinktys.lt project „Echogramos“",
+    "credit": "Mixing for a contemporary Lithuanian poetry audio platform",
+    "category": "production",
+    "href": "https://www.lrt.lt/naujienos/kultura/12/1308354/nauja-ambicija-sukure-virtualia-erdve-literaturos-sklaidai-slinktys-lt",
+    "cta": "Read on LRT",
+    "image": "/misc-images/work-12.webp"
+  },
+  {
+    "year": "2019",
+    "format": "Production · album",
+    "title": "kog leval – kraujo pelytė",
+    "credit": "Mastering",
+    "category": "production",
+    "href": "https://www.youtube.com/watch?v=lQQ-mAP-dnw",
+    "cta": "Listen on YouTube",
+    "image": "/misc-images/work-13.webp"
+  },
+  {
+    "year": "2019",
+    "format": "Remix",
+    "title": "Pindrops – Crystalgaze",
+    "credit": "Remix as Nneura",
+    "category": "remixes",
+    "href": "https://www.youtube.com/watch?v=gh5F1gvvji0",
+    "cta": "Listen on YouTube",
+    "image": "/misc-images/work-14.webp"
+  },
+  {
+    "year": "2019",
+    "format": "Band work · song",
+    "title": "dadcap – perfectly fine",
+    "credit": "Bass guitar and backing vocals",
+    "category": "bandwork",
+    "href": "https://www.youtube.com/watch?v=8EIrZ3b13GQ",
+    "cta": "Listen on YouTube",
+    "image": "/misc-images/work-15.webp"
+  },
+  {
+    "year": "2008",
+    "format": "Band work · album",
+    "title": "Arklio galia – Vienas rimtas",
+    "credit": "Drums",
+    "category": "bandwork",
+    "href": "https://www.pakartot.lt/album/vienas-rimtas",
+    "cta": "Listen on Pakartot",
+    "image": "/misc-images/work-16.webp"
+  }
 ]
 
-function WorkEntry({ work }) {
-  const [playing, setPlaying] = useState(false)
-  const year = work.date.slice(0, 4)
-
-  return (
-    <article className="misc-work">
-      <div className="misc-work-date">{year}</div>
-      <div className="misc-work-content">
-        <div className="misc-work-head">
-          <div>
-            <h3>{work.title}</h3>
-            {work.client && <p className="misc-work-client">{work.client}</p>}
-          </div>
-          <span className="misc-work-role">{work.role}</span>
-        </div>
-        {work.description && <p className="misc-work-description">{work.description}</p>}
-
-        {work.youtubeId && (
-          <div className="misc-video">
-            {playing ? (
-              <iframe
-                src={`https://www.youtube-nocookie.com/embed/${work.youtubeId}?autoplay=1`}
-                title={`${work.title} video`}
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerPolicy="strict-origin-when-cross-origin"
-                allowFullScreen
-              />
-            ) : (
-              <button
-                type="button"
-                className="misc-video-preview"
-                style={{ backgroundImage: `linear-gradient(rgba(0,0,0,.16), rgba(0,0,0,.48)), url(https://i.ytimg.com/vi/${work.youtubeId}/hqdefault.jpg)` }}
-                onClick={() => setPlaying(true)}
-                aria-label={`Play ${work.title}`}
-              >
-                <span className="misc-play-icon" aria-hidden="true">▶</span>
-                <span className="misc-preview-caption">Play video</span>
-              </button>
-            )}
-          </div>
-        )}
-
-        <a className="misc-source" href={work.url} target="_blank" rel="noopener noreferrer">
-          {work.source === 'YouTube' ? 'Watch on YouTube' : work.source === 'Facebook' ? 'Watch on Facebook' : work.source}
-          <span aria-hidden="true">↗</span>
-        </a>
-      </div>
-    </article>
-  )
-}
-
 export default function MiscellaneousPage() {
+  const [activeFilter, setActiveFilter] = useState('all')
+  const visibleWorks = activeFilter === 'all'
+    ? works
+    : works.filter((work) => work.category === activeFilter)
+
   useEffect(() => {
-    const previousTitle = document.title
+    const oldTitle = document.title
     document.title = 'Miscellaneous | Dominykas Niaura'
     let robots = document.querySelector('meta[name="robots"]')
     const created = !robots
@@ -206,7 +214,7 @@ export default function MiscellaneousPage() {
     const previousRobots = robots.content
     robots.content = 'noindex, nofollow'
     return () => {
-      document.title = previousTitle
+      document.title = oldTitle
       if (created) robots.remove()
       else robots.content = previousRobots
     }
@@ -214,30 +222,69 @@ export default function MiscellaneousPage() {
 
   return (
     <div className="misc-page">
-      <header className="misc-intro">
-        <div className="section-eyebrow accent">Selected collaborations · 2008–2026</div>
+      <section className="misc-intro">
+        <div className="section-eyebrow accent">Selected work · 2008–2026</div>
         <h1 className="project-title">Miscellaneous</h1>
-        <p>
-          Commissions, production work, guest contributions, and other sonic projects
-          beyond my own releases.
-        </p>
-      </header>
-      <div className="misc-sections">
-        {categories.map((category) => (
-          <section className="misc-category" key={category.id} id={category.id}>
-            <div className="misc-category-intro">
-              <h2>{category.title}</h2>
-              <p>{category.description}</p>
-            </div>
-            <div className="misc-work-list">
-              {works
-                .filter((work) => work.category === category.id)
-                .sort((a, b) => b.date.localeCompare(a.date))
-                .map((work) => <WorkEntry key={work.url} work={work} />)}
-            </div>
-          </section>
-        ))}
-      </div>
+        <p>Commissions, production work, remixes, radio shows, band projects, and other sonic collaborations.</p>
+      </section>
+
+      <section className="misc-archive" aria-label="Selected works">
+        <div className="misc-toolbar">
+          <div className="misc-filters" role="group" aria-label="Filter works">
+            {filters.map((filter) => (
+              <button
+                type="button"
+                key={filter.id}
+                className={`misc-filter ${activeFilter === filter.id ? 'active' : ''}`}
+                onClick={() => setActiveFilter(filter.id)}
+                aria-pressed={activeFilter === filter.id}
+              >
+                {filter.label}
+              </button>
+            ))}
+          </div>
+          <span className="misc-counter" role="status">
+            {visibleWorks.length} {visibleWorks.length === 1 ? 'work' : 'works'}
+          </span>
+        </div>
+
+        <div className="misc-grid">
+          {visibleWorks.map((work) => (
+            <a
+              className="misc-work"
+              key={work.href}
+              href={work.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`${work.title} · ${work.cta}`}
+            >
+              <div className="misc-art">
+                <img
+                  src={work.image}
+                  alt={`Artwork for ${work.title}`}
+                  loading="lazy"
+                  width="500"
+                  height="500"
+                />
+                <span className="misc-art-link" aria-hidden="true">↗</span>
+              </div>
+
+              <div className="misc-card-body">
+                <div className="misc-meta">
+                  <span>{work.year}</span>
+                  <span className="misc-dot">·</span>
+                  <span>{work.format}</span>
+                </div>
+                <h2>{work.title}</h2>
+                <p className="misc-role">{work.credit}</p>
+                <div className="misc-source">
+                  {work.cta}<span aria-hidden="true">↗</span>
+                </div>
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
     </div>
   )
 }

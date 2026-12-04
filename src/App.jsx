@@ -633,18 +633,18 @@ const projects = [
     slug: 'miscellaneous',
     navTitle: 'Misc',
     title: 'Miscellaneous',
-    years: '2005–present',
-    tags: ['commercials', 'production', 'other'],
+    years: '2008–2026',
+    tags: ['commissions', 'production', 'remixes', 'radio'],
     summary:
-      'Commercial commissions, production work, guest contributions, and other sonic projects.',
+      'Commissions, production work, remixes, radio shows, and other sonic collaborations.',
     hero: contactPerformancePhoto,
     intro: [
-      'Commercial commissions, production work, guest contributions, and other sonic projects.',
+      'Commissions, production work, remixes, radio shows, and other sonic collaborations.',
     ],
     links: [],
     works: [],
     media: [],
-    comingSoon: true,
+    comingSoon: false,
   },
 
 ]
@@ -768,7 +768,7 @@ function HomePage() {
               </>
             )
 
-            if (project.slug === 'dominykas-niaura') {
+            if (project.slug === 'dominykas-niaura' || project.slug === 'miscellaneous') {
               return (
                 <Link
                   to={`/${project.slug}`}
@@ -1144,7 +1144,7 @@ function RouterView() {
         element={<ContactPage />}
       />
 
-      {projects.map((project) => (
+      {projects.filter((project) => project.slug !== 'miscellaneous').map((project) => (
         <Route
           key={project.slug}
           path={`/${project.slug}`}
@@ -1157,8 +1157,9 @@ function RouterView() {
 
 export default function App() {
   useEffect(() => {
-    document.title =
-      'Dominykas Niaura audio work portfolio'
+    document.title = window.location.pathname === '/miscellaneous'
+      ? 'Miscellaneous | Dominykas Niaura'
+      : 'Dominykas Niaura audio work portfolio'
   }, [])
 
   return (
@@ -1188,6 +1189,8 @@ export default function App() {
                   {project.navTitle}
                 </Link>
               ))}
+
+            <Link to="/miscellaneous">Misc</Link>
 
             <Link to="/contact">Contact</Link>
           </nav>
